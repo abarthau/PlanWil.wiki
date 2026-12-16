@@ -1,6 +1,6 @@
 # Planwil
 
-Planwil planifie plusieurs projets qui partagent un même moyen : banc d'essai, machine, salle, équipe… Vous voyez la vie de chaque projet, et qui occupe le moyen à quel moment.
+Planwil planifie plusieurs projets qui partagent un même moyen : machine, salle, équipe… Vous voyez la vie de chaque projet, et qui occupe le moyen à quel moment.
 
 ![Occupation du moyen par les projets](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/moyen.png)
 
