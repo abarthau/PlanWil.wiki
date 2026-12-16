@@ -73,3 +73,17 @@ GitHub lance les tests et joint `PlanWil.html` à la version publiée. C'est ce 
 ## Proposer une modification
 
 Ouvrez d'abord une [demande](https://github.com/abarthau/PlanWil/issues) pour en discuter. Ajoutez un test avec votre modification, et n'utilisez pas de données réelles d'entreprise dans les exemples.
+
+## Charte graphique
+
+Les couleurs viennent du logo.
+
+| Couleur | Code | Rôle |
+| --- | --- | --- |
+| Noir | `#15181B` | Texte, bande du moyen, trait d'aujourd'hui |
+| Bleu | `#1D5FC4` | Boutons, sélection, premier projet |
+| Rouge | `#D3202E` | Conflits et erreurs, rien d'autre |
+| Gris clair | `#E9ECEF` | Fonds et séparations |
+| Gris moyen | `#AEB7BF` | Première barre du logo |
+
+Le logo existe en trois fichiers dans `docs/` : `logo.svg` pour fond clair, `logo-sombre.svg` pour fond sombre, et `icone.svg` pour la tuile seule. Les apparences sont définies dans `SKINS`, en haut de `src/app.js`.

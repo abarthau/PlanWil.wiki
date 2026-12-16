@@ -22,7 +22,7 @@ La vue du moyen porte son nom, en haut de la liste de gauche. Voir [Le moyen et 
 
 - **Jours**, **Semaines**, **Mois** changent l'échelle. Ctrl + molette l'ajuste plus finement.
 - **Tout voir** cadre sur toute la durée affichée.
-- **Aujourd'hui** revient à la date du jour, marquée par un trait bleu.
+- **Aujourd'hui** revient à la date du jour, marquée par un trait noir (blanc sur fond sombre).
 - **Masquer les colonnes** laisse plus de place aux barres.
 - Les [Réglages](Les-reglages) changent l'apparence et peuvent masquer les jours non travaillés.
 
@@ -48,7 +48,7 @@ Vos tailles sont mémorisées sur votre poste et ne changent rien pour vos coll�
 | --- | --- |
 | Couleur pleine avec un trait sombre dessous | L'activité occupe le moyen |
 | Couleur claire | L'activité ne l'occupe pas |
-| Contour rouge | Conflit sur le moyen |
+| Contour rouge | Conflit sur le moyen. Aucun projet ne peut être rouge : cette couleur est réservée aux conflits |
 | Trait épais au-dessus | Activité du chemin critique |
 | Petit trait au bas de la barre | Avancement |
 | Pointillés | Position actuelle d'une activité déplacée dans une simulation |

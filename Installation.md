@@ -27,6 +27,12 @@ Pour essayer sans rien enregistrer, cliquez sur **Essayer avec un exemple**.
 
 PlanWil propose votre nom et vos plannings récents : un clic suffit. Le navigateur peut redemander l'autorisation.
 
+## Changer de planning
+
+Cliquez sur **Changer de planning** en bas de la liste de gauche, ou sur le logo en haut. PlanWil enregistre vos changements et revient à l'accueil. Vous pouvez y ouvrir un planning récent ou choisir un autre dossier.
+
+Pendant une [simulation](Simulation), appliquez-la ou abandonnez-la d'abord.
+
 ## Mettre à jour
 
 1. Cliquez sur **Réglages**, en bas à gauche.
