@@ -5,11 +5,13 @@
 
 ## Installer
 
-1. Téléchargez [`Planwil.html`](https://github.com/abarthau/PlanWil/blob/main/Planwil.html) avec le bouton « Download raw file ».
+1. Téléchargez [`PlanWil.html`](https://github.com/abarthau/PlanWil/blob/main/PlanWil.html) avec le bouton « Download raw file ».
 2. Copiez-le dans le dossier partagé.
 3. Ouvrez-le avec Edge ou Chrome.
 
 ![Écran d'accueil](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/accueil.png)
+
+Si vous préparez l'installation pour toute une équipe, voir [Pour le service informatique](Pour-le-service-informatique).
 
 ## Premier lancement
 
@@ -23,14 +25,12 @@ Pour essayer sans rien enregistrer, cliquez sur **Essayer avec un exemple**.
 
 ## Les fois suivantes
 
-Planwil propose votre nom et vos plannings récents : un clic suffit. Le navigateur peut redemander l'autorisation.
+PlanWil propose votre nom et vos plannings récents : un clic suffit. Le navigateur peut redemander l'autorisation.
 
 ## Mettre à jour
 
-1. Cliquez sur l'état d'enregistrement en bas à gauche, puis sur **Réglages**.
+1. Cliquez sur **Réglages**, en bas à gauche.
 2. Cliquez sur **Rechercher une mise à jour**.
-3. Si une version plus récente existe, téléchargez le nouveau `Planwil.html` et remplacez l'ancien sur le partage.
+3. Si une version plus récente existe, téléchargez le nouveau `PlanWil.html` et remplacez l'ancien sur le partage.
 
 Le planning n'est pas touché. Il est préférable que tout le monde utilise la même version.
-
-![Réglages](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/reglages.png)

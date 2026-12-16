@@ -1,39 +1,108 @@
-## Planwil dit que mon navigateur ne convient pas
+## Ouvrir et enregistrer
 
-Firefox et Safari ne permettent pas d'enregistrer dans un dossier. Ouvrez `Planwil.html` avec Edge ou Chrome : clic droit sur le fichier, puis **Ouvrir avec**.
+### PlanWil dit que mon navigateur ne convient pas
 
-## « Planwil n'a pas le droit d'écrire dans ce dossier »
+Firefox et Safari ne permettent pas d'enregistrer dans un dossier. Ouvrez `PlanWil.html` avec Edge ou Chrome : clic droit sur le fichier, puis **Ouvrir avec**.
+
+### « PlanWil n'a pas le droit d'écrire dans ce dossier »
 
 - Vérifiez que vous pouvez créer un fichier dans ce dossier avec l'Explorateur Windows.
 - Recommencez et acceptez la demande d'autorisation du navigateur.
-- Si rien n'y fait, votre entreprise bloque peut-être cette fonction du navigateur. Demandez au service informatique d'autoriser l'accès aux fichiers pour cette page.
+- Si rien n'y fait, votre entreprise bloque peut-être cette fonction du navigateur. Montrez la page [Pour le service informatique](Pour-le-service-informatique).
 
-## Je ne vois pas les modifications d'un collègue
+### Il est écrit « Non enregistré »
 
-- Vérifiez que vous avez choisi **le même dossier**.
-- Regardez l'état en bas à gauche : il doit indiquer **Enregistré**, chez vous comme chez lui.
-- Utilisez **Synchroniser maintenant** dans le menu en bas à gauche.
+Vous êtes dans l'exemple. Cliquez sur cette mention, puis sur **Enregistrer dans un dossier partagé** pour garder votre travail.
 
-## Une activité refuse la date que je lui donne
+### Il est écrit « Non synchronisé »
+
+Le dossier partagé ne répond pas. Vos modifications restent sur votre poste et partiront à son retour. N'effacez pas les données du navigateur d'ici là.
+
+### Deux plannings récents ont le même nom de dossier
+
+Le navigateur ne donne pas à PlanWil le chemin complet. Donnez un nom clair à chaque moyen : il s'affiche dans la liste.
+
+## Dates et activités
+
+### Une activité refuse la date que je lui donne
 
 Un lien la retient : elle ne peut pas commencer avant que la précédente le permette. Le message indique laquelle. Modifiez le lien dans le panneau de droite, ou déplacez l'autre activité.
 
-## Deux plannings récents ont le même nom de dossier
+### J'ai avancé une activité, mais les suivantes n'ont pas bougé
 
-Le navigateur ne donne pas à Planwil le chemin complet. Donnez un nom clair à chaque moyen : il s'affiche dans la liste.
+C'est voulu : PlanWil repousse, mais n'avance jamais sans vous le demander. Utilisez **Resserrer les activités liées** dans le menu « ••• » du projet.
 
-## La recherche de mise à jour ne marche pas
+### Un projet a reculé alors que personne n'y a touché
 
-Votre réseau bloque peut-être GitHub. Téléchargez la nouvelle version depuis un autre poste ; le reste de Planwil fonctionne sans Internet.
+Il est sans doute lié à un autre projet qui a pris du retard. Cherchez un petit carré de couleur au coin de ses barres, ou ouvrez le **Journal**.
 
-## Mes données partent-elles sur Internet ?
+### Que deviennent les liens si je supprime ou duplique un projet ?
 
-Non. Le planning reste dans votre dossier partagé, avec une copie de travail dans votre navigateur. Planwil ne contacte GitHub que si vous cliquez sur **Rechercher une mise à jour**, et n'envoie rien du planning.
+Supprimer un projet retire ses liens avec les autres, sans déplacer leurs activités. Une copie ou un modèle ne reprend pas les liens avec d'autres projets.
 
-## Puis-je utiliser Planwil dans mon entreprise ?
+### Je ne peux pas changer la durée d'une macro-activité
 
-Oui, Planwil est distribué sous [licence MIT](https://github.com/abarthau/PlanWil/blob/main/LICENSE). Suivez aussi les règles de votre service informatique.
+Sa durée découle de ses sous-activités : modifiez-les.
 
-## Signaler un problème
+### Puis-je planifier à la demi-journée ou à l'heure ?
 
-Ouvrez une demande dans [Issues](https://github.com/abarthau/PlanWil/issues), avec la version de Planwil (visible dans les **Réglages**) et votre navigateur. N'y mettez pas d'informations confidentielles de votre entreprise.
+Non. La plus petite durée est d'un jour ouvré.
+
+## Conflits et simulation
+
+### La résolution automatique laisse des conflits
+
+Ils concernent des activités déjà commencées ou passées, que PlanWil ne déplace pas. Réglez-les à la main.
+
+### J'ai appliqué une simulation par erreur
+
+Faites Ctrl + Z. Si vous avez fermé PlanWil depuis, restaurez la copie `planning-avant-simulation` la plus récente : voir [Exports et sauvegardes](Exports-et-sauvegardes).
+
+### J'ai fermé PlanWil pendant une simulation
+
+Une simulation n'est pas enregistrée : elle est perdue. Le planning commun, lui, n'a pas changé.
+
+### Toutes les activités de mon projet sont critiques
+
+C'est normal quand elles s'enchaînent une par une, sans attente : le retard de l'une décale toutes les suivantes.
+
+## Travail à plusieurs
+
+### Je ne vois pas les modifications d'un collègue
+
+- Vérifiez que vous avez choisi **le même dossier**.
+- Regardez l'état en bas à gauche : il doit indiquer **Enregistré**, chez vous comme chez lui.
+- Vérifiez que vous avez la même version, visible dans les **Réglages**.
+- Utilisez **Synchroniser maintenant** dans le menu en bas à gauche.
+
+### Puis-je supprimer les vieux fichiers « poste » ?
+
+Non. Même ancien, un fichier `poste-….json` peut contenir une partie du planning.
+
+### Quelqu'un a supprimé un projet
+
+Il peut l'annuler avec Ctrl + Z, tant qu'il n'a pas fermé PlanWil. Sinon, restaurez une sauvegarde. Le **Journal** indique qui a fait quoi.
+
+## Outlook et Internet
+
+### PlanWil peut-il se synchroniser avec Outlook ?
+
+Pas en continu. Vous pouvez exporter un agenda (.ics) et l'ouvrir dans Outlook, mais il ne se met pas à jour ensuite.
+
+### La recherche de mise à jour ne marche pas
+
+Votre réseau bloque peut-être GitHub. Téléchargez la nouvelle version depuis un autre poste ; le reste de PlanWil fonctionne sans Internet.
+
+### Mes données partent-elles sur Internet ?
+
+Non. Le planning reste dans votre dossier partagé, avec une copie de travail dans votre navigateur. PlanWil ne contacte GitHub que si vous cliquez sur **Rechercher une mise à jour**, et n'envoie rien du planning.
+
+## Licence et aide
+
+### Puis-je utiliser PlanWil dans mon entreprise ?
+
+Oui, PlanWil est distribué sous [licence MIT](https://github.com/abarthau/PlanWil/blob/main/LICENSE). Suivez aussi les règles de votre service informatique.
+
+### Comment signaler un problème ?
+
+Ouvrez une demande dans [Issues](https://github.com/abarthau/PlanWil/issues), avec la version de PlanWil et votre navigateur. N'y mettez pas d'informations confidentielles de votre entreprise.

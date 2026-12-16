@@ -1,0 +1,75 @@
+PlanWil est écrit en JavaScript, sans serveur. `npm run build` assemble le dossier `src` en un seul fichier, `PlanWil.html`.
+
+## Construire et tester
+
+Il faut Node.js 20 ou plus récent.
+
+```
+npm ci
+npm test
+npm run build
+npx playwright install chromium
+npm run test:e2e
+```
+
+`npm test` vérifie les calculs et la fusion des données. `npm run test:e2e` pilote l'interface dans un vrai navigateur, avec plusieurs postes simulés.
+
+`PlanWil.html` fait partie du dépôt : reconstruisez-le avant chaque commit, sinon la vérification automatique échoue.
+
+## Organisation
+
+| Fichier | Rôle |
+| --- | --- |
+| `src/engine.js` | Calculs, sans lien avec l'écran : calendrier, liens, conflits, résolution, chemin critique, modèles, journal |
+| `src/store.js` | Données partagées : fusion, annulation, simulation, fichiers du dossier |
+| `src/app.js` | Interface |
+| `src/style.css` | Mise en forme ; les couleurs viennent des apparences définies dans `app.js` |
+
+## Comment les données sont fusionnées
+
+Le planning est découpé en petites valeurs, par exemple le nom d'une activité ou sa durée. Chaque valeur porte la date de sa dernière modification.
+
+- Chaque poste écrit uniquement dans son fichier `poste-….json`.
+- Toutes les 4 secondes, il lit les fichiers des autres qui ont changé.
+- Pour chaque valeur, la plus récente l'emporte.
+
+Deux postes n'écrivent donc jamais dans le même fichier, et tous arrivent au même résultat quel que soit l'ordre de lecture.
+
+## Format des fichiers
+
+```
+{
+  "format": "planwil-poste",
+  "version": 1,
+  "client": "identifiant du poste",
+  "user": "nom saisi",
+  "at": 1797450000000,
+  "data": { "t:abc.dur": [1797450000000, 5] },
+  "log": [ { "id": "…", "at": 1797450000000, "user": "…", "text": "…" } ]
+}
+```
+
+| Début de la clé | Contenu |
+| --- | --- |
+| `r.` | Nom et photo du moyen |
+| `s.` | Réglages communs |
+| `p:` | Projet |
+| `t:` | Activité |
+| `l:` | Lien entre deux activités |
+| `c:` | Indisponibilité du moyen |
+| `b:` | Activité enregistrée, proposée à la saisie |
+| `m:` | Modèle de projet |
+
+Une suppression est enregistrée avec la valeur `null`. Les sauvegardes, elles, contiennent le planning complet dans un format directement lisible.
+
+## Publier une version
+
+1. Changez le numéro dans `package.json` et complétez `CHANGELOG.md`.
+2. Lancez `npm install` puis `npm run build`.
+3. Envoyez le tout sur GitHub, puis une étiquette, par exemple `v1.0.1`.
+
+GitHub lance les tests et joint `PlanWil.html` à la version publiée. C'est ce numéro que lit la recherche de mise à jour.
+
+## Proposer une modification
+
+Ouvrez d'abord une [demande](https://github.com/abarthau/PlanWil/issues) pour en discuter. Ajoutez un test avec votre modification, et n'utilisez pas de données réelles d'entreprise dans les exemples.

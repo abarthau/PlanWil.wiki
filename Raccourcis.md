@@ -16,8 +16,11 @@
 | Glisser une barre | Déplacer l'activité |
 | Maj + glisser | Déplacer aussi toute la suite |
 | Glisser le bord droit | Changer la durée |
-| Glisser le rond à droite | Créer un lien |
+| Glisser le rond à droite | Créer un lien, même vers un autre projet affiché |
+| Cliquer sur un petit carré de couleur | Afficher les deux projets liés |
 | Glisser les points devant une ligne | Changer l'ordre |
 | Ctrl + clic, Maj + clic sur des lignes | Sélectionner plusieurs activités |
 | Ctrl + clic sur un projet de la liste | L'afficher avec les autres |
 | Ctrl + molette | Changer l'échelle |
+| Glisser le bord d'une zone | Changer sa taille |
+| Double-clic sur ce bord | Revenir à la taille d'origine |

@@ -15,14 +15,20 @@ Dans la vue du moyen, chaque conflit propose de décaler l'un ou l'autre projet 
 
 Décaler une activité repousse celles qui en dépendent : vérifiez qu'aucun nouveau conflit n'apparaît.
 
+Pour régler tous les conflits d'un coup, voir [Simulation](Simulation).
+
 ## Ordre de passage
 
 La liste donne les réservations à venir, dans l'ordre, avec les périodes libres entre elles.
 
+## Taux d'occupation
+
+La dernière ligne de la vue donne la part des jours ouvrés où le moyen est utilisé. Voir [Analyses](Analyses).
+
 ## Indisponibilités
 
-Notez ici les périodes où le moyen ne peut pas servir : maintenance, étalonnage, fermeture. Elles apparaissent en hachures et sont évitées quand Planwil cherche un créneau libre.
+Notez ici les périodes où le moyen ne peut pas servir : maintenance, étalonnage, fermeture. Elles apparaissent en hachures et sont évitées quand PlanWil cherche un créneau libre.
 
 ## Plusieurs moyens
 
-Un planning gère un seul moyen. Pour un autre moyen, choisissez un autre dossier : Planwil garde les deux dans les plannings récents.
+Un planning gère un seul moyen. Pour un autre moyen, choisissez un autre dossier : PlanWil garde les deux dans les plannings récents.
