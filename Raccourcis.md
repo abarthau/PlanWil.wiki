@@ -1,0 +1,23 @@
+| Touches | Action |
+| --- | --- |
+| Entrée | Ajouter l'activité saisie |
+| ↓ puis Entrée | Reprendre une activité proposée |
+| ← et → | Avancer ou reculer la sélection d'un jour ouvré |
+| Maj + ← ou → | Même chose, en entraînant les activités qui suivent |
+| Alt + → | Ranger dans l'activité du dessus |
+| Alt + ← | Sortir de la macro-activité |
+| Ctrl + D | Dupliquer l'activité |
+| Suppr | Supprimer l'activité ou le lien sélectionné |
+| Ctrl + Z, Ctrl + Y | Annuler, rétablir |
+| Échap | Fermer le panneau, annuler la sélection |
+
+| Souris | Action |
+| --- | --- |
+| Glisser une barre | Déplacer l'activité |
+| Maj + glisser | Déplacer aussi toute la suite |
+| Glisser le bord droit | Changer la durée |
+| Glisser le rond à droite | Créer un lien |
+| Glisser les points devant une ligne | Changer l'ordre |
+| Ctrl + clic, Maj + clic sur des lignes | Sélectionner plusieurs activités |
+| Ctrl + clic sur un projet de la liste | L'afficher avec les autres |
+| Ctrl + molette | Changer l'échelle |

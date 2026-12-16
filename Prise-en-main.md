@@ -1,0 +1,46 @@
+## Créer un projet
+
+1. Cliquez sur **+ Nouveau projet** et tapez son nom.
+2. Dans « Ajouter une activité », tapez un nom puis Entrée. Recommencez pour chaque activité.
+3. Réglez les durées dans la colonne **Jours**.
+4. Activez la colonne **Moyen** pour les activités qui occupent le moyen partagé.
+
+![Un projet et le panneau d'une activité](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/projet.png)
+
+Avec l'option **liée à la précédente**, chaque nouvelle activité commence après la dernière.
+
+## Dates et durées
+
+Les durées sont en jours ouvrés entiers. Les week-ends et les jours fériés français sont sautés ; cela se change dans les **Réglages**.
+
+| Vous modifiez | Planwil |
+| --- | --- |
+| Le début | déplace l'activité, sa durée ne change pas |
+| La fin | déplace l'activité pour qu'elle finisse ce jour-là, sa durée ne change pas |
+| Les jours | garde le début et recalcule la fin |
+
+Une durée de 0 crée un **jalon**, placé en fin de journée.
+
+À la souris, glissez la barre pour la déplacer, ou son bord droit pour changer la durée. Maj + glisser entraîne aussi toutes les activités qui suivent.
+
+## Liens entre activités
+
+Pour lier deux activités, glissez le rond à droite d'une barre jusqu'à une autre barre, ou passez par **Vient après** dans le panneau de droite. Vous pouvez y choisir :
+
+- **quand elle est finie** : l'activité commence après la fin de la précédente ;
+- **dès qu'elle commence** : les deux peuvent avancer en même temps ;
+- un **délai** en jours ouvrés.
+
+Quand une activité recule, celles qui en dépendent sont repoussées si nécessaire. Quand elle avance, les suivantes ne bougent pas. Pour supprimer les trous, ouvrez le menu « ••• » du projet et choisissez **Resserrer les activités liées**.
+
+## Reprendre une activité déjà saisie
+
+![Propositions à la saisie](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/base-activites.png)
+
+Planwil garde en mémoire toutes les activités du planning, même supprimées. Tapez quelques lettres : il propose celles qui correspondent, avec leur durée, l'occupation du moyen et leurs notes. Cliquez dessus, ou faites ↓ puis Entrée.
+
+Pour voir la liste ou retirer une proposition : menu en bas à gauche, **Activités enregistrées**.
+
+## Photo et couleur
+
+Cliquez sur la vignette à gauche du nom d'un projet pour choisir sa photo ou sa couleur. Le moyen peut aussi avoir une photo.
