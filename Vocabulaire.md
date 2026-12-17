@@ -11,7 +11,7 @@
 | **Lien** | Une activité qui dépend d'une autre, dans le même projet ou dans un autre |
 | **Macro-activité** | Une activité qui en regroupe d'autres, appelées sous-activités |
 | **Marge** | Nombre de jours dont une activité peut glisser sans retarder la fin du projet |
-| **Modèle** | Un projet type, qui sert à en créer d'autres |
+| **Modèle** | Un projet, une activité ou une macro-activité type, à réutiliser |
 | **Moyen** | Ce que les projets partagent : une machine, une salle, une équipe |
 | **Planning** | L'ensemble des projets d'un même dossier partagé, autour d'un moyen |
 | **Poste** | Un navigateur sur un PC. Edge et Chrome sur le même PC comptent pour deux |

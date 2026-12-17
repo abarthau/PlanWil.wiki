@@ -1,4 +1,16 @@
-Tous ceux qui choisissent le même dossier partagé travaillent sur le même planning. Plusieurs personnes peuvent le modifier en même temps.
+**Oui, on peut travailler à plusieurs sur le même planning, en même temps.** Il suffit que chacun ouvre PlanWil et choisisse le même dossier partagé. Personne n'a besoin d'attendre que l'autre ait fermé : le planning n'est jamais verrouillé.
+
+## Voir qui a le planning ouvert
+
+![Les personnes qui ont le planning ouvert](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/presence.png)
+
+En bas à gauche, **Aussi ouvert par** donne le nom des personnes qui ont ce planning ouvert en ce moment. Passez la souris dessus pour voir la liste complète. Un message vous prévient aussi quand quelqu'un arrive.
+
+C'est une simple information : elle ne bloque personne.
+
+- Un nom apparaît en quelques secondes, ou jusqu'à une minute si la fenêtre de PlanWil est en arrière-plan.
+- Il disparaît dès que la personne ferme PlanWil. Si son PC s'éteint brutalement ou se met en veille, il disparaît au bout de deux à trois minutes.
+- « Vous, sur un autre poste » signale que le planning est aussi ouvert sous votre nom ailleurs, ou dans un autre navigateur.
 
 ## Ce que voient vos collègues
 
@@ -25,6 +37,7 @@ PlanWil crée un sous-dossier `PlanWil-donnees` :
 | Élément | Rôle |
 | --- | --- |
 | `poste-….json` | Les modifications faites depuis un poste. Ensemble, ces fichiers forment le planning. |
+| `present-….json` | Qui a le planning ouvert. Ces fichiers se suppriment tout seuls. |
 | `sauvegardes` | Une copie complète par jour d'utilisation (30 au maximum) et avant chaque simulation appliquée (20 au maximum). |
 
 **Ne modifiez pas et ne supprimez pas les fichiers `poste-….json`.**

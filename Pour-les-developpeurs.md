@@ -12,7 +12,7 @@ npx playwright install chromium
 npm run test:e2e
 ```
 
-`npm test` vérifie les calculs et la fusion des données. `npm run test:e2e` pilote l'interface dans un vrai navigateur, avec plusieurs postes simulés.
+`npm test` vérifie les calculs et la fusion des données. `npm run test:e2e` pilote l'interface dans un vrai navigateur, avec plusieurs postes simulés. Ces tests se déroulent toujours à la même date, définie dans `test/jour.js`.
 
 `PlanWil.html` fait partie du dépôt : reconstruisez-le avant chaque commit, sinon la vérification automatique échoue.
 
@@ -22,6 +22,7 @@ npm run test:e2e
 | --- | --- |
 | `src/engine.js` | Calculs, sans lien avec l'écran : calendrier, liens, conflits, résolution, chemin critique, modèles, journal |
 | `src/store.js` | Données partagées : fusion, annulation, simulation, fichiers du dossier |
+| `src/pptx.js`, `src/xlsx.js` | Exports PowerPoint et Excel, sans bibliothèque externe |
 | `src/app.js` | Interface |
 | `src/style.css` | Mise en forme ; les couleurs viennent des apparences définies dans `app.js` |
 
@@ -33,7 +34,13 @@ Le planning est découpé en petites valeurs, par exemple le nom d'une activité
 - Toutes les 4 secondes, il lit les fichiers des autres qui ont changé.
 - Pour chaque valeur, la plus récente l'emporte.
 
+La présence passe par un fichier `present-….json` par poste, rafraîchi toutes les 20 secondes et ignoré après 100 secondes. Les âges se mesurent avec l'horloge du partage, car celles des postes peuvent différer.
+
 Deux postes n'écrivent donc jamais dans le même fichier, et tous arrivent au même résultat quel que soit l'ordre de lecture.
+
+## Politique de sécurité
+
+`build.js` calcule l'empreinte de chaque script et l'inscrit dans la politique de sécurité (CSP) de la page. Un script modifié à la main dans `PlanWil.html` ne s'exécute donc pas : changez `src/`, puis reconstruisez.
 
 ## Format des fichiers
 
@@ -58,17 +65,17 @@ Deux postes n'écrivent donc jamais dans le même fichier, et tous arrivent au m
 | `l:` | Lien entre deux activités |
 | `c:` | Indisponibilité du moyen |
 | `b:` | Activité enregistrée, proposée à la saisie |
-| `m:` | Modèle de projet |
+| `m:` | Modèle de projet, d'activité ou de macro-activité |
 
 Une suppression est enregistrée avec la valeur `null`. Les sauvegardes, elles, contiennent le planning complet dans un format directement lisible.
 
 ## Publier une version
 
 1. Changez le numéro dans `package.json` et complétez `CHANGELOG.md`.
-2. Lancez `npm install` puis `npm run build`.
+2. Lancez `npm install`, `npm run build`, `npm test` et `npm run test:e2e`.
 3. Envoyez le tout sur GitHub, puis une étiquette, par exemple `v1.0.1`.
 
-GitHub lance les tests et joint `PlanWil.html` à la version publiée. C'est ce numéro que lit la recherche de mise à jour.
+GitHub lance les tests et joint `PlanWil.html` et son empreinte SHA-256 à la version publiée. C'est ce numéro que lit la recherche de mise à jour.
 
 ## Proposer une modification
 

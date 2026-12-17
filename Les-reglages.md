@@ -4,7 +4,7 @@ Le bouton **Réglages** est en bas de la liste de gauche.
 
 ![Choix de l'apparence](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/reglages.png)
 
-Ces réglages ne changent que votre écran.
+À droite de chaque réglage, une étiquette indique s'il change seulement **votre écran** ou celui de **tous les utilisateurs**. Ceux de cette page ne changent que votre écran.
 
 - **Apparence** : comme Windows, clair, sombre, marine, sable ou contraste élevé. « Comme Windows » suit le mode clair ou sombre de votre PC.
 - **Afficher les liens entre activités** : décochez pour alléger un planning chargé. Les liens restent actifs.
@@ -27,7 +27,9 @@ Les exports PNG et PDF gardent toujours l'apparence claire.
 
 ## Planning
 
-Vous pouvez y changer le nom du moyen partagé, commun à tous, et le nom sous lequel vos collègues vous voient.
+- **Chemin critique** : l'afficher pour tous les projets. Ce choix ne change que votre écran. Voir [Analyses](Analyses).
+- **Moyen partagé** : son nom, commun à tous.
+- **Votre nom** : celui que voient vos collègues.
 
 ### Mettre votre logo
 
@@ -42,6 +44,18 @@ Une image en largeur, sur fond transparent, donne le meilleur résultat. Avec un
 
 Chaque planning a son propre logo. **Rétablir le logo PlanWil** remet celui d'origine.
 
-## Mise à jour
+## Exports
 
-En bas de la fenêtre, **Rechercher une mise à jour** compare votre version à celle publiée sur GitHub. Voir [Installation](Installation).
+![Réglages des exports](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/reglages-exports.png)
+
+Ce que contiennent vos exports : logo, date du jour, nom de la personne, légende, liens, chemin critique, pied de page, détail, échelle et papier. PlanWil y garde aussi les choix de votre dernier export. Ces choix ne changent que votre poste. Voir [Exports et sauvegardes](Exports-et-sauvegardes).
+
+## Aide
+
+![L'aide intégrée](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/reglages-aide.png)
+
+Les premiers pas, la légende, les questions fréquentes et les raccourcis. Cette aide se lit sans connexion à Internet ; seuls les liens vers ce wiki en demandent une.
+
+## À propos
+
+La version de PlanWil, le planning ouvert, la licence et les liens du projet. **Rechercher une mise à jour** compare votre version à celle publiée sur GitHub. Voir [Installation](Installation).

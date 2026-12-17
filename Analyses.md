@@ -3,11 +3,13 @@
 Le chemin critique réunit les activités dont le moindre retard décale la fin du projet.
 
 1. Ouvrez un projet.
-2. Dans le menu « ••• », choisissez **Afficher le chemin critique**.
+2. Cliquez sur **Options**, à droite de son nom, puis choisissez **Afficher le chemin critique**.
 
 ![Le chemin critique d'un projet](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/chemin-critique.png)
 
-Un trait épais apparaît au-dessus des activités concernées, et leurs liens sont épaissis. Le choix se fait projet par projet et ne change que votre écran.
+Un trait de couleur apparaît au-dessus des activités concernées, et leurs liens prennent la même couleur. Cette couleur dépend de l'apparence choisie : orange avec l'apparence claire, par exemple.
+
+Pour l'afficher dans tous les projets d'un coup : **Réglages**, **Planning**, **Afficher pour tous les projets**. Ces choix ne changent que votre écran.
 
 Dans cet exemple, la machine n'est libre que le 10 février. Les trois premières activités ont donc de la marge : elles ne sont pas critiques.
 

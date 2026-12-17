@@ -22,5 +22,6 @@ Consulter
 - [Raccourcis](Raccourcis)
 - [Vocabulaire](Vocabulaire)
 - [FAQ](FAQ)
+- [Sécurité](Securite)
 - [Service informatique](Pour-le-service-informatique)
 - [Développeurs](Pour-les-developpeurs)

@@ -36,7 +36,7 @@ Pendant une [simulation](Simulation), appliquez-la ou abandonnez-la d'abord.
 ## Mettre à jour
 
 1. Cliquez sur **Réglages**, en bas à gauche.
-2. Cliquez sur **Rechercher une mise à jour**.
+2. Dans l'onglet **À propos**, cliquez sur **Rechercher une mise à jour**.
 3. Si une version plus récente existe, téléchargez le nouveau `PlanWil.html` et remplacez l'ancien sur le partage.
 
 Le planning n'est pas touché. Il est préférable que tout le monde utilise la même version.

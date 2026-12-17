@@ -31,3 +31,15 @@ Si vous rangez une activité sous une autre, celle du dessus perd ses propres da
 **Dégrouper** retire la macro-activité et garde ses sous-activités. **Tout supprimer** efface l'ensemble.
 
 Le pliage est propre à chaque poste : replier chez vous ne change rien pour vos collègues.
+
+## Choisir le niveau affiché
+
+En tête du tableau, à côté de « Activité » ou « Projet » :
+
+| Bouton | Tous les projets | Un projet | Le moyen |
+| --- | --- | --- | --- |
+| **1** | Les projets seulement | Les activités et macro-activités | Les macro-activités |
+| **2** | Avec les activités et macro-activités | | |
+| **Tous** | Avec les sous-activités | Avec les sous-activités | Avec leur détail |
+
+Les boutons n'apparaissent que s'il y a quelque chose à replier. Les flèches devant chaque ligne restent utilisables une par une.

@@ -17,7 +17,7 @@ Avec l'option **liée à la précédente**, chaque nouvelle activité commence a
 
 Dans la fenêtre **Nouveau projet**, choisissez un modèle et la date de début : toutes les activités sont créées avec leurs durées et leurs liens.
 
-Pour créer vos propres modèles, ouvrez un projet et choisissez **Enregistrer comme modèle** dans le menu « ••• ». Vos modèles sont proposés à tous les utilisateurs du planning. Enregistrer de nouveau un projet du même nom met le modèle à jour.
+Pour créer vos propres modèles, ouvrez un projet et choisissez **Enregistrer comme modèle** dans le menu **Options**, à droite de son nom. Vos modèles sont proposés à tous les utilisateurs du planning. Enregistrer de nouveau un projet du même nom met le modèle à jour.
 
 ## Dates et durées
 
@@ -47,7 +47,7 @@ Pour lier deux activités, glissez le rond à droite d'une barre jusqu'à une au
 - **dès qu'elle commence** : les deux peuvent avancer en même temps ;
 - un **délai** en jours ouvrés.
 
-Quand une activité recule, celles qui en dépendent sont repoussées si nécessaire. Quand elle avance, les suivantes ne bougent pas. Pour supprimer les trous, ouvrez le menu « ••• » du projet et choisissez **Resserrer les activités liées**.
+Quand une activité recule, celles qui en dépendent sont repoussées si nécessaire. Quand elle avance, les suivantes ne bougent pas. Pour supprimer les trous, ouvrez le menu **Options** du projet et choisissez **Resserrer les activités liées**.
 
 ### Lier deux projets
 
@@ -71,6 +71,21 @@ Quand l'autre projet n'est pas affiché, un petit carré à sa couleur signale l
 PlanWil garde en mémoire toutes les activités du planning, même supprimées. Tapez quelques lettres : il propose celles qui correspondent, avec leur durée, l'occupation du moyen et leurs notes. Cliquez dessus, ou faites ↓ puis Entrée.
 
 Pour voir la liste ou retirer une proposition : menu en bas à gauche, **Activités enregistrées**.
+
+## Modèles d'activité et de macro-activité
+
+Pour réutiliser une étape qui revient souvent, avec toutes ses sous-activités :
+
+1. Cliquez sur l'activité ou la macro-activité.
+2. Dans le panneau de droite, cliquez sur **Enregistrer comme modèle**.
+
+Le modèle garde les durées, l'occupation du moyen, les notes et les liens entre sous-activités. Il ne garde ni les dates, ni l'avancement, ni les liens vers le reste du projet.
+
+![Choisir un modèle d'activité](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/modeles-activite.png)
+
+Pour l'ajouter à un projet, cliquez sur **Modèles**, sous la liste des activités, ou tapez son nom dans la case de saisie.
+
+Les modèles sont communs à tous les utilisateurs du planning. Enregistrer de nouveau sous le même nom met le modèle à jour. Les projets où il a déjà servi ne changent pas.
 
 ## Photo et couleur
 

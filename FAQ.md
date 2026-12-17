@@ -30,7 +30,7 @@ Un lien la retient : elle ne peut pas commencer avant que la précédente le per
 
 ### J'ai avancé une activité, mais les suivantes n'ont pas bougé
 
-C'est voulu : PlanWil repousse, mais n'avance jamais sans vous le demander. Utilisez **Resserrer les activités liées** dans le menu « ••• » du projet.
+C'est voulu : PlanWil repousse, mais n'avance jamais sans vous le demander. Utilisez **Resserrer les activités liées** dans le menu **Options** du projet.
 
 ### Un projet a reculé alors que personne n'y a touché
 
@@ -66,7 +66,25 @@ Une simulation n'est pas enregistrée : elle est perdue. Le planning commun, lui
 
 C'est normal quand elles s'enchaînent une par une, sans attente : le retard de l'une décale toutes les suivantes.
 
+## Sécurité
+
+### Mes données partent-elles sur Internet ?
+
+Non. Elles restent dans le dossier partagé. Voir [Sécurité](Securite).
+
 ## Travail à plusieurs
+
+### Peut-on modifier le planning à plusieurs en même temps ?
+
+Oui. Choisissez tous le même dossier partagé : les modifications de chacun sont réunies automatiquement. Si deux personnes changent exactement la même case, la dernière saisie l'emporte. Voir [Le travail en commun](Le-travail-en-commun).
+
+### Peut-on réunir plusieurs moyens dans un même fichier ?
+
+Oui, depuis la page d'accueil. Voir [Exports et sauvegardes](Exports-et-sauvegardes).
+
+### Comment savoir si quelqu'un d'autre a le planning ouvert ?
+
+Regardez **Aussi ouvert par**, en bas à gauche. Votre collègue doit utiliser la même version de PlanWil que vous pour y apparaître.
 
 ### Je ne vois pas les modifications d'un collègue
 

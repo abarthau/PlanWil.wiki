@@ -14,7 +14,7 @@ Cette page répond aux questions habituelles avant une mise à disposition en en
 
 ## Droits nécessaires
 
-Les utilisateurs doivent pouvoir **lire, créer, modifier et supprimer** des fichiers dans le dossier choisi. La suppression sert à limiter le nombre de sauvegardes. PlanWil n'écrit que dans le sous-dossier `PlanWil-donnees`.
+Les utilisateurs doivent pouvoir **lire, créer, modifier et supprimer** des fichiers dans le dossier choisi. La suppression sert à limiter le nombre de sauvegardes et à retirer le nom des personnes qui ferment PlanWil. Chaque poste ouvert écrit un très petit fichier de présence toutes les 20 secondes. PlanWil n'écrit que dans le sous-dossier `PlanWil-donnees`.
 
 Pour un planning en lecture seule, il n'y a pas de mode prévu : diffusez un export PDF ou PNG.
 
@@ -30,10 +30,9 @@ La recherche de mise à jour contacte `api.github.com`, puis `raw.githubusercont
 
 ## Sécurité
 
-- Les droits sont ceux du partage : qui peut écrire dans le dossier peut modifier tout le planning.
-- Le journal et les noms sont une aide au travail en équipe, pas une preuve : rien n'empêche de saisir un autre nom ou de modifier les fichiers à la main.
-- Les fichiers ne sont pas chiffrés. Protégez le dossier comme vos autres documents.
-- Une copie de travail reste dans le navigateur de chaque utilisateur. Elle disparaît si les données du navigateur sont effacées.
+Les droits sont ceux du partage : qui peut écrire dans le dossier peut modifier tout le planning. Les fichiers ne sont pas chiffrés et les noms sont déclaratifs.
+
+La page [Sécurité](Securite) détaille les protections, les limites, les bonnes pratiques et la vérification du fichier téléchargé.
 
 ## Sauvegarde
 
@@ -41,4 +40,4 @@ Incluez le dossier dans vos sauvegardes habituelles. PlanWil garde en plus ses p
 
 ## Déployer et mettre à jour
 
-Placez une seule copie de `PlanWil.html` sur le partage, et un raccourci vers elle sur les postes. Pour mettre à jour, remplacez ce fichier. Tout le monde doit utiliser la même version : une version plus ancienne ignore les informations qu'elle ne connaît pas, comme les macro-activités.
+Placez une seule copie de `PlanWil.html` sur le partage, de préférence dans un dossier en lecture seule, et un raccourci vers elle sur les postes. Pour mettre à jour, remplacez ce fichier. Tout le monde doit utiliser la même version : une version plus ancienne ignore les informations qu'elle ne connaît pas, comme les macro-activités.

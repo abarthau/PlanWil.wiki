@@ -49,7 +49,7 @@ Vos tailles sont mémorisées sur votre poste et ne changent rien pour vos coll�
 | Couleur pleine avec un trait sombre dessous | L'activité occupe le moyen |
 | Couleur claire | L'activité ne l'occupe pas |
 | Contour rouge | Conflit sur le moyen. Aucun projet ne peut être rouge : cette couleur est réservée aux conflits |
-| Trait épais au-dessus | Activité du chemin critique |
+| Trait de couleur au-dessus, orange avec l'apparence claire | Activité du chemin critique |
 | Petit trait au bas de la barre | Avancement |
 | Pointillés | Position actuelle d'une activité déplacée dans une simulation |
 | Hachures sur la bande du moyen | Moyen indisponible |

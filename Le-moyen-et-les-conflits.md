@@ -1,5 +1,19 @@
 ![Conflits, ordre de passage et indisponibilités](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/conflits.png)
 
+## Macro-activités et détail
+
+La vue du moyen réunit les sous-activités sous le nom de leur macro-activité. Une activité sans macro-activité garde son propre nom.
+
+Tous les noms restent lisibles en entier sous la bande noire : si la place manque, un projet occupe plusieurs lignes. Dans la bande elle-même, un nom peut être raccourci quand plusieurs projets se chevauchent.
+
+Pour voir le détail, cliquez sur la barre d'une macro-activité, ici ou dans la bande noire. Ses sous-activités apparaissent dessous, en clair quand elles n'occupent pas le moyen. Un second clic les masque. La flèche devant un projet ouvre ou ferme toutes ses macro-activités.
+
+![Le détail d'une macro-activité](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/detail-moyen.png)
+
+Les conflits et l'ordre de passage suivent la même règle. Cliquer sur un conflit ouvre directement l'activité concernée.
+
+Glisser la barre d'une macro-activité déplace toutes ses sous-activités. Des pointillés entre deux blocs signalent des jours où elle n'occupe pas le moyen.
+
 ## Quand y a-t-il conflit ?
 
 - Deux projets **différents** occupent le moyen le même jour ouvré.
