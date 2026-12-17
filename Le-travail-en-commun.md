@@ -1,5 +1,7 @@
 **Oui, on peut travailler à plusieurs sur le même planning, en même temps.** Il suffit que chacun ouvre PlanWil et choisisse le même dossier partagé. Personne n'a besoin d'attendre que l'autre ait fermé : le planning n'est jamais verrouillé.
 
+![Deux personnes modifient le même planning](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/a-plusieurs.gif)
+
 ## Voir qui a le planning ouvert
 
 ![Les personnes qui ont le planning ouvert](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/presence.png)
@@ -37,8 +39,9 @@ PlanWil crée un sous-dossier `PlanWil-donnees` :
 | Élément | Rôle |
 | --- | --- |
 | `poste-….json` | Les modifications faites depuis un poste. Ensemble, ces fichiers forment le planning. |
+| `modeles` | Les modèles PowerPoint ajoutés depuis la fenêtre d'export. |
 | `present-….json` | Qui a le planning ouvert. Ces fichiers se suppriment tout seuls. |
-| `sauvegardes` | Une copie complète par jour d'utilisation (30 au maximum) et avant chaque simulation appliquée (20 au maximum). |
+| `sauvegardes` | Une copie complète par jour d'utilisation (30 au maximum), avant chaque simulation appliquée (20 au maximum), avant chaque copie depuis un autre planning (20 au maximum), et des copies automatiques, toutes les 10 minutes au départ. |
 
 **Ne modifiez pas et ne supprimez pas les fichiers `poste-….json`.**
 
@@ -47,5 +50,7 @@ PlanWil crée un sous-dossier `PlanWil-donnees` :
 Toute personne qui a le droit d'écrire dans le dossier partagé. Les droits se règlent sur le partage Windows, pas dans PlanWil.
 
 ## Ce qui reste sur votre poste
+
+Le détail de ce qui est enregistré, et où, est dans [Où sont vos données](Protection-des-donnees).
 
 Votre nom, vos réglages d'affichage, les plannings récents et les macro-activités repliées sont propres à votre navigateur.

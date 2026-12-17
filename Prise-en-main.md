@@ -1,5 +1,7 @@
 Vous préférez un pas à pas ? Suivez l'[exemple complet](Exemple-complet).
 
+![Créer des activités, les lier et réserver le moyen](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/planifier.gif)
+
 ## Créer un projet
 
 1. Cliquez sur **+ Nouveau projet**, tapez son nom et cliquez sur **Créer le projet**.
@@ -9,7 +11,30 @@ Vous préférez un pas à pas ? Suivez l'[exemple complet](Exemple-complet).
 
 ![Un projet et le panneau d'une activité](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/projet.png)
 
-Avec l'option **liée à la précédente**, chaque nouvelle activité commence après la dernière.
+Une nouvelle activité prend le même niveau que la ligne du dessus. La zone de saisie indique où elle ira ; le bouton **⇤** à sa gauche la fait remonter d'un niveau.
+
+### Lier à la précédente
+
+La case **liée à la précédente**, à côté de la zone de saisie, lie chaque nouvelle activité à celle du dessus. Elle est décochée au premier niveau, et cochée pour les sous-activités.
+
+Vous l'avez oubliée ? Cochez-la après coup, sans rien taper : l'activité sélectionnée, ou la dernière, est liée à celle du dessus, et la flèche apparaît.
+
+- Une activité dont vous avez choisi les dates ne bouge pas. Si elle commence avant la fin de la précédente, le lien reçoit un délai négatif, modifiable dans le panneau de droite.
+- Une activité qui vient d'être créée, sans date choisie, se place juste après la précédente.
+
+## Coller une liste depuis Excel
+
+![Coller une liste depuis Excel](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/coller-excel.gif)
+
+1. Dans Excel, copiez vos cellules, une ligne par activité.
+2. Dans le projet, cliquez dans « Ajouter une activité » et faites Ctrl + V. Ou passez par **Options**, **Coller une liste depuis Excel…**.
+3. Vérifiez l'aperçu, puis cliquez sur **Ajouter**.
+
+Le nom suffit. PlanWil reconnaît aussi la durée, le début, la fin, l'avancement, les notes et l'occupation du moyen, d'après les titres des colonnes ou leur contenu. Les dates sont lues au format français (12/01/2027).
+
+Pour créer des sous-activités, mettez des espaces devant leur nom, décalez-les d'une colonne, ou ajoutez une colonne « Niveau ». Une liste contient 500 lignes au plus.
+
+La liste collée reste dans PlanWil : rien ne lie ensuite le planning au fichier Excel.
 
 ## Partir d'un modèle
 
@@ -27,6 +52,7 @@ Les durées sont en jours ouvrés entiers. Les week-ends et les jours fériés f
 | --- | --- |
 | Le début | déplace l'activité, sa durée ne change pas |
 | La fin | déplace l'activité pour qu'elle finisse ce jour-là, sa durée ne change pas |
+| Le début, puis aussitôt la fin | garde le début et recalcule les jours |
 | Les jours | garde le début et recalcule la fin |
 
 Une durée de 0 crée un **jalon**, placé en fin de journée.

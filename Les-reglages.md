@@ -42,7 +42,22 @@ Le logo est commun à tous les utilisateurs du planning. Il apparaît en haut à
 
 Une image en largeur, sur fond transparent, donne le meilleur résultat. Avec une apparence sombre, PlanWil ajoute un fond blanc pour que le logo reste lisible.
 
-Chaque planning a son propre logo. **Rétablir le logo PlanWil** remet celui d'origine.
+Chaque planning a son propre logo. Pour le copier vers d'autres, voir [Plusieurs moyens](Plusieurs-moyens). **Rétablir le logo PlanWil** remet celui d'origine.
+
+## Autres moyens
+
+![Mettre en commun avec d'autres moyens](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/reglages-communs.png)
+
+Copier d'un planning à l'autre les périodes d'arrêt, le logo, la semaine de travail, les modèles et les activités enregistrées. Voir [Plusieurs moyens](Plusieurs-moyens).
+
+## Sauvegardes
+
+Le planning est copié automatiquement, s'il a changé. Deux réglages, communs à tous les utilisateurs :
+
+- **Une copie toutes les** : de 1 à 480 minutes, 10 au départ.
+- **Nombre de copies gardées** : de 1 à 200, 20 au départ. Les plus anciennes sont effacées.
+
+Décochez **Copier le planning à intervalles réguliers** pour arrêter. Pour recharger une copie, voir [Exports et sauvegardes](Exports-et-sauvegardes).
 
 ## Exports
 
@@ -58,4 +73,6 @@ Les premiers pas, la légende, les questions fréquentes et les raccourcis. Cett
 
 ## À propos
 
-La version de PlanWil, le planning ouvert, la licence et les liens du projet. **Rechercher une mise à jour** compare votre version à celle publiée sur GitHub. Voir [Installation](Installation).
+La version de PlanWil, le planning ouvert, la licence et les liens du projet. **Rechercher une mise à jour** compare votre version à celle publiée sur GitHub. **Vérifier à l'ouverture de PlanWil** le fait tout seul, une fois par jour au plus ; décochez pour l'éviter. Ce choix ne concerne que votre poste. Quand une version est disponible, vous pouvez lire ses nouveautés et l'installer. Voir [Installation](Installation).
+
+**Effacer mes données de ce navigateur…** retire votre nom, vos préférences, vos favoris et vos plannings récents de ce PC. Les plannings restent dans leur dossier. Voir [Où sont vos données](Protection-des-donnees).

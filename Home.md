@@ -2,11 +2,15 @@
 
 PlanWil planifie plusieurs projets qui partagent un même moyen : machine, salle, équipe… Vous voyez la vie de chaque projet, et qui occupe le moyen à quel moment.
 
+![Créer des activités, les lier et réserver le moyen](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/planifier.gif)
+
 ![Occupation du moyen par les projets](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/moyen.png)
 
 L'outil tient dans un seul fichier, `PlanWil.html`, à ouvrir dans Microsoft Edge ou Google Chrome. Il n'y a rien à installer, et le planning reste dans votre dossier partagé.
 
 **On peut travailler à plusieurs sur le même planning, en même temps.** Chacun voit les modifications des autres en quelques secondes, et qui a le planning ouvert. Voir [Le travail en commun](Le-travail-en-commun).
+
+**Vos données restent chez vous.** Rien n'est envoyé sur Internet. Voir [Où sont vos données](Protection-des-donnees).
 
 ## Débuter
 
@@ -17,8 +21,11 @@ L'outil tient dans un seul fichier, `PlanWil.html`, à ouvrir dans Microsoft Edg
 ## Utiliser
 
 - [Les vues](Les-vues) : choisir ce qui s'affiche, et lire les barres.
-- [Les macros](Les-macros) : regrouper et replier des activités.
+- [Niveaux et sous-projets](Les-macros) : regrouper, replier, découper un projet.
+- [À faire](A-faire) : les retards, cette semaine et la suivante.
+- [Jalons](Jalons) : entrées et sorties, synthèse, retards.
 - [Le moyen et les conflits](Le-moyen-et-les-conflits) : qui passe quand.
+- [Plusieurs moyens](Plusieurs-moyens) : tous les moyens sur un écran, fermetures et réglages en commun.
 - [Simulation](Simulation) : essayer sans risque, résoudre les conflits automatiquement.
 - [Analyses](Analyses) : chemin critique et taux d'occupation.
 - [Le travail en commun](Le-travail-en-commun) : travailler à plusieurs en même temps, voir qui est présent, journal, réseau.
@@ -27,6 +34,7 @@ L'outil tient dans un seul fichier, `PlanWil.html`, à ouvrir dans Microsoft Edg
 ## Consulter
 
 - [Les réglages](Les-reglages)
+- [Où sont vos données](Protection-des-donnees) : ce qui est enregistré, où, et comment l'effacer.
 - [Sécurité](Securite) : protections, limites et bonnes pratiques.
 - [Raccourcis](Raccourcis)
 - [Vocabulaire](Vocabulaire)

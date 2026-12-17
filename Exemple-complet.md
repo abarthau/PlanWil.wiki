@@ -11,7 +11,8 @@ Les dates des captures partent du lundi 4 janvier 2027. Chez vous, elles partent
 ## 2. Créer la pièce A
 
 1. Cliquez sur **Créer un projet**, tapez « Pièce A », puis Entrée.
-2. Ajoutez trois activités, en validant chacune avec Entrée. Laissez **liée à la précédente** coché.
+2. Sous la liste, cochez **liée à la précédente**.
+3. Ajoutez trois activités, en validant chacune avec Entrée.
 
 | Activité | Jours | Moyen |
 | --- | --- | --- |

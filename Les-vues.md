@@ -18,6 +18,16 @@ Tous les projets sur la même échelle de temps. La flèche devant un projet le 
 
 La vue du moyen porte son nom, en haut de la liste de gauche. Voir [Le moyen et les conflits](Le-moyen-et-les-conflits).
 
+## Rechercher
+
+![Rechercher une activité](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/recherche.gif)
+
+Ctrl + F, ou la loupe à côté de **Projets**, cherche dans tous les projets : noms des activités, projets et notes. Les accents ne comptent pas. ↑ et ↓ choisissent, Entrée ouvre.
+
+## Détails au survol
+
+Laissez la souris sur une barre : PlanWil affiche ses dates, son avancement, ce qui vient avant et après, ses conflits et le début des notes.
+
 ## Régler l'affichage
 
 - **Jours**, **Semaines**, **Mois** changent l'échelle. Ctrl + molette l'ajuste plus finement.
@@ -48,11 +58,14 @@ Vos tailles sont mémorisées sur votre poste et ne changent rien pour vos coll�
 | --- | --- |
 | Couleur pleine avec un trait sombre dessous | L'activité occupe le moyen |
 | Couleur claire | L'activité ne l'occupe pas |
+| Contour en pointillés, fond clair | Réservation du moyen [à confirmer](Le-moyen-et-les-conflits) |
 | Contour rouge | Conflit sur le moyen. Aucun projet ne peut être rouge : cette couleur est réservée aux conflits |
 | Trait de couleur au-dessus, orange avec l'apparence claire | Activité du chemin critique |
 | Petit trait au bas de la barre | Avancement |
-| Pointillés | Position actuelle d'une activité déplacée dans une simulation |
-| Hachures sur la bande du moyen | Moyen indisponible |
+| Flèche en pointillés orange | Lien à régler, après le déplacement d'un [jalon](Jalons) |
+| Cadre vide en pointillés | Position actuelle d'une activité déplacée dans une simulation |
+| Rayures grises, sur la bande du moyen et derrière les activités | Moyen indisponible |
 | Petit carré de couleur au coin d'une barre | Lien avec un projet qui n'est pas affiché |
-| Losange | Jalon |
-| Crochet | Projet ou macro-activité |
+| Losange ou autre symbole, vide ou plein | [Jalon](Jalons) d'entrée, jalon de sortie |
+| Crochet | Projet ou macro-activité, plus clair à chaque niveau |
+| Teinte de la ligne, dans le tableau | Niveau de l'activité |

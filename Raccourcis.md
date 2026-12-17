@@ -1,11 +1,13 @@
 | Touches | Action |
 | --- | --- |
+| Ctrl + F | Rechercher une activité ou un projet |
+| Ctrl + V dans la case d'ajout | Coller une liste copiée dans Excel |
 | Entrée | Ajouter l'activité saisie |
 | ↓ puis Entrée | Reprendre une activité proposée |
 | ← et → | Avancer ou reculer la sélection d'un jour ouvré |
 | Maj + ← ou → | Même chose, en entraînant les activités qui suivent |
 | Alt + → | Ranger dans l'activité du dessus |
-| Alt + ← | Sortir de la macro-activité |
+| Alt + ← | Remonter d'un niveau |
 | Ctrl + D | Dupliquer l'activité |
 | Suppr | Supprimer l'activité ou le lien sélectionné |
 | Ctrl + Z, Ctrl + Y | Annuler, rétablir |

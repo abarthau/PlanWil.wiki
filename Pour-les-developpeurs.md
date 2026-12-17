@@ -38,6 +38,10 @@ La présence passe par un fichier `present-….json` par poste, rafraîchi toute
 
 Deux postes n'écrivent donc jamais dans le même fichier, et tous arrivent au même résultat quel que soit l'ordre de lecture.
 
+## Éléments copiés d'un planning à l'autre
+
+`copyShared` (dans `src/store.js`) copie les éléments choisis. Un arrêt garde son identifiant dans tous les plannings : c'est ce qui permet de le mettre à jour sans doublon. Pour écrire dans un autre planning, PlanWil l'ouvre comme d'habitude et n'écrit que le fichier de ce poste.
+
 ## Politique de sécurité
 
 `build.js` calcule l'empreinte de chaque script et l'inscrit dans la politique de sécurité (CSP) de la page. Un script modifié à la main dans `PlanWil.html` ne s'exécute donc pas : changez `src/`, puis reconstruisez.
@@ -67,13 +71,15 @@ Deux postes n'écrivent donc jamais dans le même fichier, et tous arrivent au m
 | `b:` | Activité enregistrée, proposée à la saisie |
 | `m:` | Modèle de projet, d'activité ou de macro-activité |
 
+Pour une activité, les champs sont : `p` (projet), `parent`, `name`, `start`, `dur`, `moyen`, `prov` (réservation à confirmer), `done`, `notes`, `ord` (rang), `mil` et `sym` (type et symbole d'un jalon). Les images sont des textes `data:image/…;base64`.
+
 Une suppression est enregistrée avec la valeur `null`. Les sauvegardes, elles, contiennent le planning complet dans un format directement lisible.
 
 ## Publier une version
 
 1. Changez le numéro dans `package.json` et complétez `CHANGELOG.md`.
 2. Lancez `npm install`, `npm run build`, `npm test` et `npm run test:e2e`.
-3. Envoyez le tout sur GitHub, puis une étiquette, par exemple `v1.0.1`.
+3. Envoyez le tout sur GitHub, puis une étiquette, par exemple `v1.1.1`.
 
 GitHub lance les tests et joint `PlanWil.html` et son empreinte SHA-256 à la version publiée. C'est ce numéro que lit la recherche de mise à jour.
 

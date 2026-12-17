@@ -32,6 +32,10 @@ Un lien la retient : elle ne peut pas commencer avant que la précédente le per
 
 C'est voulu : PlanWil repousse, mais n'avance jamais sans vous le demander. Utilisez **Resserrer les activités liées** dans le menu **Options** du projet.
 
+### Que veut dire « lien à régler » ?
+
+Un jalon a été déplacé sans décaler les activités qui en dépendent. Voir [Jalons](Jalons).
+
 ### Un projet a reculé alors que personne n'y a touché
 
 Il est sans doute lié à un autre projet qui a pris du retard. Cherchez un petit carré de couleur au coin de ses barres, ou ouvrez le **Journal**.
@@ -39,6 +43,10 @@ Il est sans doute lié à un autre projet qui a pris du retard. Cherchez un peti
 ### Que deviennent les liens si je supprime ou duplique un projet ?
 
 Supprimer un projet retire ses liens avec les autres, sans déplacer leurs activités. Une copie ou un modèle ne reprend pas les liens avec d'autres projets.
+
+### Une activité ne veut pas descendre plus bas
+
+Il y a cinq niveaux au maximum, en comptant ce qu'elle contient. Pour découper davantage, créez un [sous-projet](Les-macros).
 
 ### Je ne peux pas changer la durée d'une macro-activité
 
@@ -48,6 +56,14 @@ Sa durée découle de ses sous-activités : modifiez-les.
 
 Non. La plus petite durée est d'un jour ouvré.
 
+### Je colle une liste Excel et les colonnes sont mal reconnues
+
+Ajoutez une première ligne de titres : Activité, Durée, Début, Fin, Avancement, Notes. Les durées sont en jours ouvrés.
+
+### Une activité en retard n'apparaît pas dans « À faire »
+
+Vérifiez son avancement : à 100 %, elle est considérée comme faite. Regardez aussi les filtres en haut de la page.
+
 ## Conflits et simulation
 
 ### La résolution automatique laisse des conflits
@@ -56,7 +72,7 @@ Ils concernent des activités déjà commencées ou passées, que PlanWil ne dé
 
 ### J'ai appliqué une simulation par erreur
 
-Faites Ctrl + Z. Si vous avez fermé PlanWil depuis, restaurez la copie `planning-avant-simulation` la plus récente : voir [Exports et sauvegardes](Exports-et-sauvegardes).
+Faites Ctrl + Z. Si vous avez fermé PlanWil depuis, rechargez la copie « Avant une simulation » la plus récente : voir [Exports et sauvegardes](Exports-et-sauvegardes).
 
 ### J'ai fermé PlanWil pendant une simulation
 
@@ -70,7 +86,15 @@ C'est normal quand elles s'enchaînent une par une, sans attente : le retard de 
 
 ### Mes données partent-elles sur Internet ?
 
-Non. Elles restent dans le dossier partagé. Voir [Sécurité](Securite).
+Non. Elles restent dans le dossier partagé, avec une copie de vos propres modifications dans votre navigateur. PlanWil ne contacte GitHub que pour lire le numéro de la dernière version, et n'envoie rien du planning. Voir [Où sont vos données](Protection-des-donnees).
+
+### Où sont enregistrées les photos ?
+
+Dans les fichiers du planning, dans votre dossier partagé, en petite taille. Le fichier d'origine n'est pas copié, et le lieu de prise de vue n'est pas gardé.
+
+### Comment effacer mes données de ce PC ?
+
+**Réglages**, **À propos**, **Effacer mes données de ce navigateur…**. Le planning partagé n'est pas touché.
 
 ## Travail à plusieurs
 
@@ -81,6 +105,10 @@ Oui. Choisissez tous le même dossier partagé : les modifications de chacun son
 ### Peut-on réunir plusieurs moyens dans un même fichier ?
 
 Oui, depuis la page d'accueil. Voir [Exports et sauvegardes](Exports-et-sauvegardes).
+
+### Comment mettre une fermeture sur plusieurs moyens ?
+
+Saisissez-la une fois, puis cliquez sur **Appliquer à d'autres moyens…** sous les indisponibilités. Voir [Plusieurs moyens](Plusieurs-moyens).
 
 ### Comment savoir si quelqu'un d'autre a le planning ouvert ?
 
@@ -99,7 +127,7 @@ Non. Même ancien, un fichier `poste-….json` peut contenir une partie du plann
 
 ### Quelqu'un a supprimé un projet
 
-Il peut l'annuler avec Ctrl + Z, tant qu'il n'a pas fermé PlanWil. Sinon, restaurez une sauvegarde. Le **Journal** indique qui a fait quoi.
+Il peut l'annuler avec Ctrl + Z, tant qu'il n'a pas fermé PlanWil. Sinon, rechargez une copie avec **Sauvegardes**, en bas à gauche. Le **Journal** indique qui a fait quoi.
 
 ## Outlook et Internet
 
@@ -110,10 +138,6 @@ Pas en continu. Vous pouvez exporter un agenda (.ics) et l'ouvrir dans Outlook, 
 ### La recherche de mise à jour ne marche pas
 
 Votre réseau bloque peut-être GitHub. Téléchargez la nouvelle version depuis un autre poste ; le reste de PlanWil fonctionne sans Internet.
-
-### Mes données partent-elles sur Internet ?
-
-Non. Le planning reste dans votre dossier partagé, avec une copie de travail dans votre navigateur. PlanWil ne contacte GitHub que si vous cliquez sur **Rechercher une mise à jour**, et n'envoie rien du planning.
 
 ## Licence et aide
 

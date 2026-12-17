@@ -2,19 +2,25 @@
 
 Cliquez sur **Exporter**, en haut à droite. Réglez l'export à gauche : l'aperçu se met à jour. Puis choisissez le format, en bas.
 
+![Exporter vers PowerPoint](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/export-powerpoint.gif)
+
 ![La fenêtre d'export et son aperçu](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/export.png)
 
 | Choix | Effet |
 | --- | --- |
 | **Vue** | Le moyen, tous les projets, les projets cochés ou un seul projet |
-| **Détail** | Comme à l'écran, projets seulement, macro-activités, ou toutes les activités |
+| **Détail** | Comme à l'écran, projets seulement, macro-activités, jusqu'au niveau 2, 3 ou 4 s'ils existent, ou toutes les activités |
 | **Échelle** | Comme à l'écran, jours, semaines, mois, ou ajustée à la page |
 | **Papier** | A4 ou A3, paysage ou portrait, pour le PDF |
 | **Période** | Deux dates. Vide, elle couvre toute la durée |
 | **Titre**, **Nom**, **Pied de page** | Les textes imprimés |
-| **Cases à cocher** | Logo, date du jour, nom de la personne, légende, liens, chemin critique |
+| **Cases à cocher** | Logo, date du jour, nom de la personne, légende, liens, jalons, chemin critique |
+| **Commencer à aujourd'hui** | Place la date du jour au bord gauche du planning |
+| **Colonne des noms** | Ajoute à gauche la liste des activités. Sans elle, les noms sont sur les barres ou à côté |
+| **Une page par projet** | Une diapositive, une page PDF ou une feuille Excel par projet |
+| **Modèle (PPT)** | Le modèle PowerPoint à utiliser |
 
-Ces choix ne changent pas ce que vous voyez à l'écran.
+Échelle, papier, textes et contenu se trouvent sous **Mise en page et contenu**, à déplier. Ces choix ne changent pas ce que vous voyez à l'écran.
 
 | Format | Pour |
 | --- | --- |
@@ -27,9 +33,27 @@ Ces choix ne changent pas ce que vous voyez à l'écran.
 
 Le logo, la date et le nom figurent sur l'image, le PDF et la présentation. La vue et la période s'appliquent à tous les formats, le détail à tous sauf l'agenda.
 
+### Commencer à aujourd'hui
+
+Cochez cette case pour un planning tourné vers la suite :
+
+- la date du jour est au bord gauche, dans tous les formats dessinés ;
+- les activités terminées avant aujourd'hui n'y figurent pas ;
+- une activité en cours commence au bord gauche. Ses vraies dates restent dans les tableaux Excel et CSV.
+
+La case est retenue d'un export à l'autre, et la date suit le jour de l'export. La date de fin reste au choix. Dans Excel, avec l'échelle en semaines ou en mois, la première colonne est la semaine ou le mois en cours.
+
+### Une page par projet
+
+La case est cochée au départ. Un sous-projet reste avec son projet.
+
+- Chaque page couvre la durée de son projet, ou la période choisie.
+- Dans la vue du moyen, la bande du haut montre toujours tous les projets ; les autres y sont estompés.
+- L'image (PNG), le tableau CSV et l'agenda gardent tous les projets ensemble.
+
 ### Excel
 
-Le fichier `.xlsx` contient deux feuilles :
+Sans la case **Une page par projet**, le fichier `.xlsx` contient deux feuilles :
 
 - **Planning** : le planning dessiné avec des cellules de couleur, par jour, semaine ou mois. Les conflits sont en rouge, avec un « ! ». Les boutons **1**, **2** et **3** d'Excel, à gauche, replient les niveaux.
 - **Activités** : une ligne par activité, avec de vraies dates et de vrais nombres, à filtrer, trier ou calculer.
@@ -42,9 +66,26 @@ Modifier ce fichier ne change pas le planning dans PlanWil.
 
 Chaque barre, texte et lien est une vraie forme PowerPoint : vous pouvez la déplacer, la recolorer ou la supprimer. Ces retouches ne modifient pas le planning.
 
-- Un long planning continue sur plusieurs diapositives, coupées de préférence entre deux projets.
-- Avec l'échelle « Comme à l'écran », le planning est ajusté à la diapositive. Le choix du papier ne compte pas.
+- Un long projet continue sur plusieurs diapositives, pour que les textes restent lisibles.
+- Le planning est toujours ajusté à la diapositive : l'échelle et le papier ne comptent pas.
+- Au-dessus de l'aperçu, **PowerPoint** montre les diapositives.
 - Le fichier est au format `.pptx`, pour PowerPoint 2010 et les versions suivantes.
+
+#### Utiliser le modèle de votre entreprise
+
+1. Dans la fenêtre d'export, à la ligne **Modèle (PPT)**, choisissez **Ajouter un modèle…**.
+2. Choisissez un fichier `.potx` ou `.pptx`.
+3. Vérifiez la **Disposition** : PlanWil choisit d'abord celle qui n'a qu'un titre.
+
+![Choisir un modèle PowerPoint](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/export-modele.png)
+
+- Le modèle est copié dans le dossier partagé, dans `PlanWil-donnees\modeles`. Vos collègues le trouvent dans la liste. Pour le retirer, supprimez-le de ce dossier.
+- Un fichier `.potx` posé à côté de `PlanWil-donnees` est proposé aussi.
+- Le fond, les polices, le titre, le pied de page et le numéro viennent du modèle. Les barres gardent les couleurs des projets.
+- Le logo de PlanWil n'est pas ajouté : c'est celui du modèle qui compte.
+- Si le modèle contient des diapositives, une case permet de les garder avant le planning. Par défaut, elles sont retirées.
+- L'aperçu montre la place du titre et du planning, sans le décor du modèle.
+- Les macros d'un modèle `.potm` ou `.pptm` ne sont pas reprises. Un fichier protégé par un mot de passe est refusé.
 
 ### Plusieurs moyens dans un même fichier
 
@@ -64,6 +105,8 @@ Chaque moyen a son propre planning, donc son propre dossier. Pour en réunir plu
 | **Excel** | Une feuille par moyen, et la liste de toutes les activités avec une colonne « Moyen » |
 | **Tableau (CSV)** | Cette liste seule |
 
+**Une page par projet** est décochée au départ ici : chaque moyen garde sa page. Les modèles PowerPoint des plannings cochés sont proposés.
+
 **Même période pour tous** place les dates au même endroit sur chaque page, pour comparer les moyens.
 
 Le navigateur peut demander l'autorisation de lire chaque dossier. PlanWil ne fait que lire : il ne modifie aucun de ces plannings.
@@ -79,6 +122,17 @@ La **période** est retenue aussi : vérifiez-la avant d'exporter. **Réinitiali
 
 Ces choix restent sur votre poste. Le logo se change dans l'onglet **Planning** des réglages.
 
+### Exports favoris
+
+Pour un export que vous refaites souvent :
+
+1. Réglez la fenêtre d'export, puis cliquez sur **Enregistrer comme favori…**.
+2. Donnez-lui un nom et choisissez son format.
+
+Une flèche apparaît à côté d'**Exporter** : choisissez un favori, et le fichier est créé tout de suite. Dans la fenêtre d'export, cliquer sur un favori reprend ses réglages sans exporter.
+
+Un favori garde la période choisie. Pour un export régulier, cochez plutôt **Commencer à aujourd'hui** : la date suivra. Les favoris sont propres à votre poste. Ceux qui portent sur un projet ne sont proposés que dans son planning.
+
 ### Ouvrir l'agenda dans Outlook
 
 Le fichier `.ics` s'ouvre avec un double-clic, ou depuis Outlook par l'ouverture d'un calendrier. Choisissez un calendrier séparé : il sera plus facile à supprimer et à remplacer par un export plus récent.
@@ -87,15 +141,26 @@ Depuis la vue du moyen, l'agenda ne contient que les réservations et les indisp
 
 ## Sauvegardes
 
-PlanWil fait une copie du planning chaque jour où il est utilisé et garde les 30 dernières, dans `PlanWil-donnees\sauvegardes`.
+PlanWil garde des copies du planning dans `PlanWil-donnees\sauvegardes` :
 
-Pour faire une copie vous-même : menu en bas à gauche, **Télécharger une copie**.
+| Copie | Quand | Gardées | Nom du fichier |
+| --- | --- | --- | --- |
+| **Automatique** | Toutes les 10 minutes, si le planning a changé | 20 | `auto-…` |
+| **Du jour** | Une fois par jour d'utilisation | 30 | `planning-` suivi de la date |
+| **Avant une opération importante** : [simulation](Simulation) appliquée, [copie depuis un autre moyen](Plusieurs-moyens), mise à jour de l'outil, rechargement | À chaque fois | 20 de chaque sorte | `planning-avant-…` |
 
-PlanWil fait aussi une copie avant chaque [simulation](Simulation) appliquée, et garde les 20 dernières. Leur nom commence par `planning-avant-simulation`.
+L'intervalle et le nombre des copies automatiques se changent dans **Réglages**, **Sauvegardes**, pour tous les utilisateurs du planning. Quand plusieurs personnes ont le planning ouvert, un seul poste fait la copie. Il n'y a pas de copie automatique quand personne n'a le planning ouvert, ni dans l'exemple.
 
-## Restaurer
+## Recharger une copie
 
-1. Ouvrez le menu en bas à gauche et choisissez **Restaurer une sauvegarde**.
-2. Dans `PlanWil-donnees\sauvegardes`, sélectionnez le fichier voulu. Son nom donne sa date.
+![Les sauvegardes du planning](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/sauvegardes.png)
 
-La restauration remplace le planning **pour tout le monde**. Ctrl + Z permet de revenir en arrière tant que vous n'avez pas fermé PlanWil.
+1. Cliquez sur **Sauvegardes**, en bas à gauche.
+2. Choisissez une copie. À droite, PlanWil indique son contenu et ce qui changerait. **Toutes** ajoute les copies du jour et celles faites avant une opération importante.
+3. Cliquez sur **Recharger cette copie**.
+
+Le planning est remplacé **pour tout le monde**. Une copie du planning actuel est faite juste avant, et Ctrl + Z permet de revenir en arrière tant que vous n'avez pas fermé PlanWil. Les modèles et les activités enregistrées depuis sont gardés.
+
+**Faire une copie maintenant** ajoute une copie à la liste, sans attendre. Elle compte parmi les copies automatiques : la plus ancienne est effacée si le nombre est atteint.
+
+Pour garder une copie ailleurs : menu en bas à gauche, **Télécharger une copie**. Pour la reprendre : **Sauvegardes**, **Depuis un fichier…**.

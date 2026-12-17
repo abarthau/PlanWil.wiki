@@ -9,8 +9,11 @@ Débuter
 Utiliser
 
 - [Les vues](Les-vues)
-- [Les macros](Les-macros)
+- [Niveaux et sous-projets](Les-macros)
+- [À faire](A-faire)
+- [Jalons](Jalons)
 - [Le moyen et les conflits](Le-moyen-et-les-conflits)
+- [Plusieurs moyens](Plusieurs-moyens)
 - [Simulation](Simulation)
 - [Analyses](Analyses)
 - [Le travail en commun](Le-travail-en-commun)
@@ -22,6 +25,7 @@ Consulter
 - [Raccourcis](Raccourcis)
 - [Vocabulaire](Vocabulaire)
 - [FAQ](FAQ)
+- [Où sont vos données](Protection-des-donnees)
 - [Sécurité](Securite)
 - [Service informatique](Pour-le-service-informatique)
 - [Développeurs](Pour-les-developpeurs)
