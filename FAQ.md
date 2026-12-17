@@ -94,7 +94,7 @@ Dans les fichiers du planning, dans votre dossier partagé, en petite taille. Le
 
 ### Comment effacer mes données de ce PC ?
 
-**Réglages**, **À propos**, **Effacer mes données de ce navigateur…**. Le planning partagé n'est pas touché.
+**Menu**, **Réglages**, **À propos**, **Effacer mes données de ce navigateur…**. Le planning partagé n'est pas touché.
 
 ## Travail à plusieurs
 
@@ -118,8 +118,8 @@ Regardez **Aussi ouvert par**, en bas à gauche. Votre collègue doit utiliser l
 
 - Vérifiez que vous avez choisi **le même dossier**.
 - Regardez l'état en bas à gauche : il doit indiquer **Enregistré**, chez vous comme chez lui.
-- Vérifiez que vous avez la même version, visible dans les **Réglages**.
-- Utilisez **Synchroniser maintenant** dans le menu en bas à gauche.
+- Vérifiez que vous avez la même version, visible dans **Menu**, **Réglages**, **À propos**.
+- Utilisez **Synchroniser maintenant** : cliquez sur l'état du planning, tout en bas à gauche.
 
 ### Puis-je supprimer les vieux fichiers « poste » ?
 
@@ -127,7 +127,7 @@ Non. Même ancien, un fichier `poste-….json` peut contenir une partie du plann
 
 ### Quelqu'un a supprimé un projet
 
-Il peut l'annuler avec Ctrl + Z, tant qu'il n'a pas fermé PlanWil. Sinon, rechargez une copie avec **Sauvegardes**, en bas à gauche. Le **Journal** indique qui a fait quoi.
+Il peut l'annuler avec Ctrl + Z, tant qu'il n'a pas fermé PlanWil. Sinon, rechargez une copie avec **Menu**, **Sauvegardes**. Le **Journal**, dans le même menu, indique qui a fait quoi.
 
 ## Outlook et Internet
 

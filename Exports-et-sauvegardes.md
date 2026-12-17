@@ -155,7 +155,7 @@ L'intervalle et le nombre des copies automatiques se changent dans **Réglages**
 
 ![Les sauvegardes du planning](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/sauvegardes.png)
 
-1. Cliquez sur **Sauvegardes**, en bas à gauche.
+1. Cliquez sur **Menu**, à gauche, puis sur **Sauvegardes**.
 2. Choisissez une copie. À droite, PlanWil indique son contenu et ce qui changerait. **Toutes** ajoute les copies du jour et celles faites avant une opération importante.
 3. Cliquez sur **Recharger cette copie**.
 
@@ -163,4 +163,4 @@ Le planning est remplacé **pour tout le monde**. Une copie du planning actuel e
 
 **Faire une copie maintenant** ajoute une copie à la liste, sans attendre. Elle compte parmi les copies automatiques : la plus ancienne est effacée si le nombre est atteint.
 
-Pour garder une copie ailleurs : menu en bas à gauche, **Télécharger une copie**. Pour la reprendre : **Sauvegardes**, **Depuis un fichier…**.
+Pour garder une copie ailleurs : cliquez sur l'état du planning, tout en bas à gauche, puis **Télécharger une copie**. Pour la reprendre : **Menu**, **Sauvegardes**, **Depuis un fichier…**.

@@ -7,7 +7,7 @@ Un jalon est une activité de durée 0 : une date à tenir, sans travail. PlanWi
 
 ## Choisir le type
 
-Cliquez sur le jalon : le panneau de droite propose **Entrée** ou **Sortie**. Vous pouvez aussi le changer dans la vue **Jalons**.
+Cliquez sur le jalon : le panneau de droite propose **Entrée** ou **Sortie**. Vous pouvez aussi le changer dans le tableau des jalons.
 
 Tant que vous n'avez pas choisi, PlanWil le déduit : un jalon qui ne vient après aucune activité est une entrée, les autres sont des sorties. Vérifiez donc les livraisons liées à une autre activité.
 
@@ -37,27 +37,40 @@ La question vient aussi quand c'est une autre activité qui déplace le jalon. D
 
 Avec **Je m'en occupe**, les liens qui ne sont plus respectés sont dessinés en pointillés orange et ne déplacent plus rien. **Liens à régler**, en bas de l'écran, les montre un par un. Pour régler un lien : déplacez l'activité, changez le délai, ou cliquez sur **décalez-la maintenant**. Dès que les dates conviennent, il redevient normal.
 
-## La synthèse
+## Gérer les jalons
 
-Cliquez sur **Jalons**, dans la liste de gauche.
+Cliquez sur **Jalons**, en haut de l'écran (un losange si l'écran est étroit), puis sur **Gérer les jalons…**. **Fermer** revient au planning.
 
 ![La synthèse des jalons](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/jalons.png)
 
-Un tableau réunit tous les jalons, projet par projet, avec leur date, leur type et leur état. **Par date** les range plutôt mois par mois. **Afficher la frise** ajoute un schéma au-dessus : une ligne par projet.
+Un tableau réunit tous les jalons, projet par projet, avec leur date, leur type, leur probabilité, leur état et une note. **Par date** les range plutôt mois par mois. **Afficher la frise** ajoute un schéma au-dessus : une ligne par projet.
 
 Pour un seul projet : menu **Options** du projet, puis **Voir ses jalons**.
 
 - **Filtrer** : par type, par état (à venir, en retard, atteint) et par projet. Choisir un projet inclut ses sous-projets.
-- **Ajouter** : nom, type, projet et date, puis **Ajouter**. Le jalon est créé sans lien avec les autres activités.
-- **Modifier** : la date et le type se changent dans la liste. Si la date est un jour non travaillé, PlanWil prend le jour ouvré suivant.
+- **Ajouter** : en haut, indiquez le nom, le type, le projet, la date, et si vous voulez une probabilité et une note. Le jalon est créé sans lien avec les autres activités.
+- **Modifier** : tout se change dans le tableau, directement : symbole, nom, date, type, probabilité et note. Pour changer de projet, passez en **Par date** et utilisez la colonne **Projet**. Si la date est un jour non travaillé, PlanWil prend le jour ouvré suivant.
+- **Supprimer** : la croix au bout de la ligne. Ctrl + Z annule.
 - **Atteint** : cochez la case quand c'est fait. Un jalon passé et non coché est « en retard ».
-- **Ouvrir** : cliquez sur un nom ou un losange pour voir le jalon dans son projet.
-- **Exporter (Excel)** : la liste affichée, avec les notes.
+- **Ouvrir** : la flèche ↗ au bout de la ligne montre le jalon dans son projet.
+- **Exporter (Excel)** : la liste affichée, avec les probabilités et les notes.
+
+## Probabilité
+
+Elle indique vos chances de tenir la date, de 0 à 100 %. Un tiret signifie qu'elle n'est pas renseignée.
+
+- Sous 50 %, elle s'affiche en rouge ; de 50 à 79 %, en orange ; au-dessus, en vert.
+- Elle figure dans le tableau, le panneau de droite du jalon, l'info-bulle, la page [À faire](A-faire) et l'export Excel des jalons.
+- C'est une indication : elle ne déplace rien et ne change pas les calculs.
+
+## Note
+
+Cliquez dans la colonne **Note** et tapez votre texte ; la case s'agrandit si besoin. C'est la même note que dans le panneau de droite du jalon.
 
 ## Afficher ou masquer les jalons
 
-Dans la vue d'un projet ou de tous les projets, cliquez sur **Jalons** (un losange si l'écran est étroit), à gauche d'**Exporter**, puis cochez **D'entrée** et **De sortie**. Le bouton prend un contour de couleur quand des jalons sont masqués.
+Cliquez sur **Jalons**, en haut de l'écran, puis cochez **D'entrée** et **De sortie**. Le bouton prend un contour de couleur quand des jalons sont masqués.
 
-Masquer ne supprime rien : les liens continuent d'agir, et la synthèse montre toujours tous les jalons. Ce choix ne change que votre écran.
+Masquer ne supprime rien : les liens continuent d'agir, et le tableau des jalons les montre toujours tous. Ce choix ne change que votre écran.
 
 Dans la fenêtre **Exporter**, la case **Jalons** décide s'ils figurent sur l'export.

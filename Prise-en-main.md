@@ -96,7 +96,7 @@ Quand l'autre projet n'est pas affiché, un petit carré à sa couleur signale l
 
 PlanWil garde en mémoire toutes les activités du planning, même supprimées. Tapez quelques lettres : il propose celles qui correspondent, avec leur durée, l'occupation du moyen et leurs notes. Cliquez dessus, ou faites ↓ puis Entrée.
 
-Pour voir la liste ou retirer une proposition : menu en bas à gauche, **Activités enregistrées**.
+Pour voir la liste ou retirer une proposition : cliquez sur l'état du planning, tout en bas à gauche, puis **Activités enregistrées**.
 
 ## Modèles d'activité et de macro-activité
 

@@ -71,7 +71,7 @@ Deux postes n'écrivent donc jamais dans le même fichier, et tous arrivent au m
 | `b:` | Activité enregistrée, proposée à la saisie |
 | `m:` | Modèle de projet, d'activité ou de macro-activité |
 
-Pour une activité, les champs sont : `p` (projet), `parent`, `name`, `start`, `dur`, `moyen`, `prov` (réservation à confirmer), `done`, `notes`, `ord` (rang), `mil` et `sym` (type et symbole d'un jalon). Les images sont des textes `data:image/…;base64`.
+Pour une activité, les champs sont : `p` (projet), `parent`, `name`, `start`, `dur`, `moyen`, `prov` (réservation à confirmer), `done`, `notes`, `ord` (rang), `mil`, `sym` et `prob` (type, symbole et probabilité d'un jalon). Les images sont des textes `data:image/…;base64`.
 
 Une suppression est enregistrée avec la valeur `null`. Les sauvegardes, elles, contiennent le planning complet dans un format directement lisible.
 

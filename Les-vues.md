@@ -1,3 +1,5 @@
+Les vues et les projets sont dans la liste de gauche. Les autres commandes sont rangées dans le **Menu**, dessous : **Simuler**, **Tous les moyens**, **Journal**, **Sauvegardes**, **Réglages** et **Changer de planning**.
+
 ## Un projet
 
 Cliquez sur son nom dans la liste de gauche. La bande sombre en haut montre aussi les autres projets qui occupent le moyen.
@@ -33,7 +35,7 @@ Laissez la souris sur une barre : PlanWil affiche ses dates, son avancement, ce 
 - **Jours**, **Semaines**, **Mois** changent l'échelle. Ctrl + molette l'ajuste plus finement.
 - **Tout voir** cadre sur toute la durée affichée.
 - **Aujourd'hui** revient à la date du jour, marquée par un trait noir (blanc sur fond sombre).
-- **Masquer les colonnes** laisse plus de place aux barres.
+- **Masquer les colonnes**, en haut du tableau, laisse plus de place aux barres.
 - Les [Réglages](Les-reglages) changent l'apparence et peuvent masquer les jours non travaillés.
 
 ## Changer la taille des zones

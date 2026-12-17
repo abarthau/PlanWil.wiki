@@ -1,4 +1,4 @@
-Le bouton **Réglages** est en bas de la liste de gauche.
+Cliquez sur **Menu**, en bas de la liste de gauche, puis sur **Réglages**.
 
 ## Affichage
 

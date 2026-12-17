@@ -23,7 +23,7 @@ L'outil tient dans un seul fichier, `PlanWil.html`, à ouvrir dans Microsoft Edg
 - [Les vues](Les-vues) : choisir ce qui s'affiche, et lire les barres.
 - [Niveaux et sous-projets](Les-macros) : regrouper, replier, découper un projet.
 - [À faire](A-faire) : les retards, cette semaine et la suivante.
-- [Jalons](Jalons) : entrées et sorties, synthèse, retards.
+- [Jalons](Jalons) : entrées et sorties, probabilité, notes, retards.
 - [Le moyen et les conflits](Le-moyen-et-les-conflits) : qui passe quand.
 - [Plusieurs moyens](Plusieurs-moyens) : tous les moyens sur un écran, fermetures et réglages en commun.
 - [Simulation](Simulation) : essayer sans risque, résoudre les conflits automatiquement.

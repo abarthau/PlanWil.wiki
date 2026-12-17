@@ -4,7 +4,7 @@ Chaque moyen a son propre planning, dans son propre dossier. Cette page explique
 
 ![Tous les moyens sur un seul écran](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/tous-les-moyens.gif)
 
-**Tous les moyens**, dans la liste de gauche ou sur la page d'accueil, affiche l'occupation de chaque moyen sur la même échelle de temps. Pour chacun, vous voyez :
+**Tous les moyens**, dans le **Menu** à gauche ou sur la page d'accueil, affiche l'occupation de chaque moyen sur la même échelle de temps. Pour chacun, vous voyez :
 
 - son taux d'occupation sur la période, et ses conflits à venir ;
 - le premier créneau libre pour la durée que vous indiquez en haut.

@@ -66,13 +66,13 @@ Un modèle PowerPoint, lui, est copié tel quel. Vérifiez ce qu'il contient ava
 ### Ce qui n'est pas effacé tout de suite
 
 - Le contenu d'une activité supprimée disparaît du planning, mais le journal peut encore citer son nom, et les sauvegardes la contiennent jusqu'à leur remplacement.
-- La base d'activités garde le nom, la durée et les notes des activités supprimées, pour les proposer de nouveau. Pour ne plus voir une proposition : menu en bas à gauche, **Activités enregistrées**. Elle est alors masquée, mais reste dans le fichier.
+- La base d'activités garde le nom, la durée et les notes des activités supprimées, pour les proposer de nouveau. Pour ne plus voir une proposition : cliquez sur l'état du planning, tout en bas à gauche, puis **Activités enregistrées**. Elle est alors masquée, mais reste dans le fichier.
 
 ## Ce qui reste dans votre navigateur
 
 PlanWil utilise la base locale du navigateur (IndexedDB), propre à votre session Windows et à ce navigateur. Elle n'est pas synchronisée avec votre compte Microsoft ou Google.
 
-Pour l'effacer : **Réglages**, **À propos**, **Effacer mes données de ce navigateur…**. Le dossier partagé n'est pas touché.
+Pour l'effacer : **Menu**, **Réglages**, **À propos**, **Effacer mes données de ce navigateur…**. Le dossier partagé n'est pas touché.
 
 **À savoir** : le navigateur range au même endroit les données de toutes les pages ouvertes depuis un fichier (adresse en `file://`). Un autre fichier HTML, ouvert sur le même PC avec le même navigateur, pourrait donc lire ce que PlanWil y garde. N'ouvrez pas de fichier HTML dont vous ignorez la provenance. Le service informatique peut supprimer ce risque : voir [Pour le service informatique](Pour-le-service-informatique).
 

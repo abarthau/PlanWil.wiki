@@ -26,7 +26,7 @@ Ctrl + Z n'annule que vos propres modifications. Si un collègue a changé le m�
 
 ![Le journal des modifications](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/journal.png)
 
-**Journal**, en bas de la liste de gauche, montre qui a changé quoi, et quand. Cherchez un nom, une activité ou un projet, et cliquez sur une ligne pour aller à l'activité. Chaque poste garde ses 300 dernières modifications.
+**Journal**, dans le **Menu** à gauche, montre qui a changé quoi, et quand. Cherchez un nom, une activité ou un projet, et cliquez sur une ligne pour aller à l'activité. Chaque poste garde ses 300 dernières modifications.
 
 ## Si le réseau coupe
 

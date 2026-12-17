@@ -29,7 +29,7 @@ PlanWil propose votre nom et vos plannings récents : un clic suffit. Le navigat
 
 ## Changer de planning
 
-Cliquez sur **Changer de planning** en bas de la liste de gauche, ou sur le logo en haut. PlanWil enregistre vos changements et revient à l'accueil. Vous pouvez y ouvrir un planning récent ou choisir un autre dossier.
+Cliquez sur **Menu**, à gauche, puis sur **Changer de planning**, ou sur le logo en haut. PlanWil enregistre vos changements et revient à l'accueil. Vous pouvez y ouvrir un planning récent ou choisir un autre dossier.
 
 Pendant une [simulation](Simulation), appliquez-la ou abandonnez-la d'abord.
 
@@ -37,7 +37,7 @@ Pendant une [simulation](Simulation), appliquez-la ou abandonnez-la d'abord.
 
 À l'ouverture, PlanWil vous prévient si une nouvelle version est publiée : **Voir les nouveautés** montre ce qui change, **Mettre à jour…** l'installe. Pour vérifier vous-même :
 
-1. Cliquez sur **Réglages**, en bas à gauche.
+1. Cliquez sur **Menu**, à gauche, puis sur **Réglages**.
 2. Dans l'onglet **À propos**, cliquez sur **Rechercher une mise à jour**.
 3. Si une version plus récente existe, cliquez sur **Mettre à jour…**.
 

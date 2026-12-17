@@ -2,7 +2,7 @@ Une simulation est une copie du planning, visible de vous seul. Vous essayez, vo
 
 ## Faire une simulation
 
-1. Cliquez sur **Simuler**, en bas de la liste de gauche.
+1. Cliquez sur **Menu**, à gauche, puis sur **Simuler**.
 2. Modifiez le planning comme d'habitude. Les pointillés montrent la position actuelle des activités déplacées.
 3. Cliquez sur **Comparer** pour voir l'effet sur la fin de chaque projet et sur les conflits.
 4. Choisissez **Appliquer** ou **Abandonner**.
