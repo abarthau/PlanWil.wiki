@@ -1,4 +1,4 @@
-**Oui, on peut travailler à plusieurs sur le même planning, en même temps.** Il suffit que chacun ouvre PlanWil et choisisse le même dossier partagé. Personne n'a besoin d'attendre que l'autre ait fermé : le planning n'est jamais verrouillé.
+**Oui, on peut travailler à plusieurs sur le même planning, en même temps.** Il suffit que chacun ouvre PlanWil et choisisse le même dossier partagé. Vous pouvez le leur [proposer sur la page d'accueil](Dossiers-partages). Personne n'a besoin d'attendre que l'autre ait fermé : le planning n'est jamais verrouillé.
 
 ![Deux personnes modifient le même planning](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/a-plusieurs.gif)
 

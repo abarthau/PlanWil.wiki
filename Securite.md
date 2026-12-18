@@ -18,8 +18,9 @@ Cette page décrit comment PlanWil protège vos données, ce qu'il ne protège p
 | Une formule cachée dans l'export Excel ou CSV | Dans Excel, tous les textes sont écrits comme du texte. Dans le CSV, les cellules qui commencent par `=`, `+`, `-` ou `@` sont neutralisées |
 | Une mise à jour abîmée ou interceptée | Le fichier téléchargé n'est installé que si son empreinte SHA-256 est celle donnée par GitHub ; il est relu après écriture, et l'ancien est gardé. Cela ne protège pas d'un compte GitHub piraté |
 | Un modèle PowerPoint piégé | Il est lu comme un simple document : ses macros ne sont ni exécutées ni reprises, et sa taille est limitée |
+| Une liste de dossiers partagés falsifiée | Elle est lue comme du texte et contrôlée, jamais exécutée. Aucun dossier ne s'ouvre sans que l'utilisateur l'ait désigné, et PlanWil vérifie qu'il contient un planning |
 | Des informations cachées dans une photo | La photo est redessinée : le lieu et l'appareil ne sont pas gardés |
-| Une saisie envoyée par le correcteur du navigateur | Le correcteur orthographique et les suggestions de texte sont désactivés dans PlanWil |
+| Une saisie envoyée par le correcteur du navigateur | Le correcteur et les suggestions du navigateur sont désactivés. PlanWil utilise un dictionnaire intégré à la page, sans connexion |
 | Une perte de données | Chaque poste n'écrit que son fichier ; une copie complète est faite toutes les 10 minutes si le planning a changé (réglable), chaque jour, avant chaque simulation appliquée et avant chaque copie depuis un autre planning |
 
 Ces protections sont vérifiées par des tests automatiques, dans `test/securite.js`.
@@ -73,6 +74,7 @@ Décembre 2026, par relecture du code et tests automatiques. Ce n'est pas un aud
 - **Corrigé** : une date absurde ou des jours travaillés invalides dans un fichier falsifié pouvaient bloquer la page.
 - **Corrigé** : certaines valeurs du journal n'étaient pas contrôlées.
 - **Ajouté** : la politique de sécurité de la page, l'empreinte des versions publiées, et des versions figées pour les outils de publication GitHub.
+- **Dictionnaire** : français « Classique » 7.5, licence MPL 2.0. C'est une liste de mots, pas du code.
 - **Bibliothèques** : HTM 3.1.1 et la version de Preact qu'il contient, identiques à celles publiées sur npm. La faille CVE-2026-22028 de Preact ne concerne pas cette version, plus ancienne que les versions touchées.
 
 ## Signaler une faille

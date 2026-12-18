@@ -1,6 +1,8 @@
 | Touches | Action |
 | --- | --- |
 | Ctrl + F | Rechercher une activité ou un projet |
+| Ctrl + Entrée | Dans la **Revue** : valider et passer au suivant |
+| Ctrl + B, Ctrl + I, Ctrl + U | Dans un commentaire : gras, italique, souligné |
 | Ctrl + V dans la case d'ajout | Coller une liste copiée dans Excel |
 | Entrée | Ajouter l'activité saisie |
 | ↓ puis Entrée | Reprendre une activité proposée |

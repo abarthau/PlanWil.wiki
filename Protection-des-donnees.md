@@ -21,15 +21,17 @@ Cette page dit précisément quelles données PlanWil enregistre, où, sous quel
 
 | Donnée | Où | Sous quelle forme |
 | --- | --- | --- |
-| Projets, activités, dates, liens, notes, avancement | Dossier partagé, fichiers `poste-….json` | Texte |
+| Projets, activités, dates, liens, notes, avancement, commentaires de revue | Dossier partagé, fichiers `poste-….json` | Texte |
 | Nom de chaque utilisateur | Dossier partagé, dans son fichier `poste-….json` | Texte, tel que saisi |
 | Journal : qui a changé quoi, et quand, avec les valeurs d'avant et d'après (textes, notes et photos compris) | Dossier partagé, dans le même fichier | Les 300 dernières modifications de chaque poste |
 | Photos du moyen et des projets | Dossier partagé, à l'intérieur des fichiers `poste-….json` | Image réduite à 160 × 160 pixels |
 | Logo | Au même endroit | Image réduite à 480 × 200 pixels au plus |
 | Personnes présentes | Dossier partagé, `present-….json` | Nom de l'utilisateur ; le fichier s'efface à la fermeture |
+| Liste des [dossiers de travail partagés](Dossiers-partages) | À côté de `PlanWil.html`, fichier `PlanWil-partages.css` | Nom et emplacement du dossier, nom de la personne qui l'a partagé |
 | Copies de sauvegarde | Dossier partagé, `sauvegardes` | Le planning complet, images comprises. Les copies automatiques contiennent aussi le nom de la personne dont le poste a fait la copie |
 | Modèles PowerPoint | Dossier partagé, `modeles` | Le fichier d'origine, sans changement |
 | Votre nom, vos préférences, vos exports favoris | Votre navigateur | Base locale du navigateur |
+| Mots ajoutés au correcteur | Votre navigateur | Texte |
 | Liste de vos plannings récents | Votre navigateur | Nom du dossier, du moyen et des projets, photo du moyen |
 | Copie de travail de vos propres modifications | Votre navigateur | Pour ne rien perdre si le réseau coupe |
 | Fichiers exportés | Là où votre navigateur range ses téléchargements | Excel, PowerPoint, PDF, image, CSV ou agenda |
@@ -110,7 +112,7 @@ Le navigateur lui-même bloque toute autre adresse : la page contient une règle
 
 ## Ce qui ne dépend pas de PlanWil
 
-- **Les extensions et les assistants du navigateur** peuvent lire les pages ouvertes, si vous ou votre entreprise les y autorisez. PlanWil désactive le correcteur orthographique et les suggestions de texte, qui peuvent envoyer ce que vous tapez à un service en ligne.
+- **Les extensions et les assistants du navigateur** peuvent lire les pages ouvertes, si vous ou votre entreprise les y autorisez. PlanWil a son propre correcteur orthographique, qui n'envoie rien. Il désactive celui du navigateur et les suggestions de texte, qui peuvent envoyer ce que vous tapez à un service en ligne.
 - **Un dossier synchronisé dans le cloud** (OneDrive, SharePoint…) envoie ses fichiers à ce service. Choisissez un partage interne si vos données ne doivent pas sortir.
 - **Les fichiers exportés** ne sont plus protégés par les droits du dossier : faites attention à qui vous les envoyez.
 

@@ -1,0 +1,70 @@
+**Revue**, dans la liste de gauche, sert à préparer un point d'avancement. Vous passez sur chaque jalon et chaque activité de premier niveau, vous mettez à jour les dates et le commentaire, puis PlanWil en tire un reporting.
+
+![Passer en revue, puis sortir le reporting](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/revue.gif)
+
+## Passer en revue
+
+Projet par projet, les jalons viennent d'abord, puis les activités de premier niveau. Les sous-activités n'y figurent pas.
+
+1. Choisissez un projet en haut de la page, ou gardez **Tous les projets**.
+2. Modifiez les dates et l'avancement si besoin. Pour un jalon : la date, la probabilité et la case **Atteint**.
+3. Écrivez le **Commentaire d'avancement** : ce qui est fait, ce qui bloque, la suite.
+4. Cliquez sur **Valider et suivant**, ou Ctrl + Entrée.
+
+![La revue d'une activité](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/revue.png)
+
+- Une coche indique ce qui a été vu aujourd'hui, par vous ou par un collègue. Elle disparaît le lendemain.
+- **Valider** sans rien changer confirme que le commentaire est toujours bon. **Passer** avance sans rien marquer.
+- Le commentaire de la revue précédente reste affiché sous le nouveau, avec sa date. Un seul est conservé.
+- Les dates suivent les mêmes règles que dans le planning : les activités liées se décalent, et PlanWil demande votre avis si un jalon lié bouge.
+- Pour une macro-activité, changer une date déplace toutes ses sous-activités. Sa durée et son avancement viennent d'elles.
+- **Sans ce qui est terminé** retire les activités faites et les jalons atteints, sauf ceux que vous venez de voir.
+
+Le commentaire se modifie aussi dans le panneau de droite du planning. Il est limité à 4 000 caractères et distinct des **Notes**, qui ne sont pas reprises dans le reporting.
+
+## Mettre en forme le commentaire
+
+La barre au-dessus du texte propose le gras, l'italique, le souligné, le rouge pour un point d'attention, les puces, la numérotation et le retrait. La dernière icône efface la mise en forme.
+
+| Pour | Au clavier |
+| --- | --- |
+| Gras, italique, souligné | Ctrl + B, Ctrl + I, Ctrl + U |
+| Commencer une liste à puces | `-` puis Espace, en début de ligne |
+| Commencer une liste numérotée | `1.` puis Espace, en début de ligne |
+| Changer le retrait dans une liste | Tab, Maj + Tab |
+| Sortir d'une liste | Entrée sur une ligne vide |
+
+La mise en forme est reprise dans le PDF, la copie, Excel et PowerPoint. Un texte collé depuis Word garde son gras, son italique, son souligné, son rouge et ses listes ; le reste est retiré.
+
+## Corriger l'orthographe
+
+Les mots inconnus sont soulignés en rouge. Cliquez dessus pour choisir une proposition, l'ignorer ou l'ajouter à votre dictionnaire. **Mots à vérifier**, sous le texte, passe de l'un à l'autre.
+
+![Le correcteur orthographique](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/correcteur.png)
+
+- **Aucun texte n'est envoyé.** Le dictionnaire français est dans `PlanWil.html`, et le correcteur du navigateur reste désactivé.
+- Il vérifie chaque mot, pas les accords ni la grammaire : « les pièce » n'est pas signalé.
+- Les noms de vos projets, activités et utilisateurs sont acceptés, comme les sigles, les références et les noms propres en cours de phrase.
+- Les mots que vous ajoutez restent dans votre navigateur.
+- La case **Orthographe** désactive le correcteur.
+
+## Sortir le reporting
+
+Cliquez sur **Reporting**, en haut de la page.
+
+![Le reporting](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/reporting.png)
+
+| Bouton | Résultat |
+| --- | --- |
+| **Copier** | Le tableau mis en forme, à coller dans un message ou un document Word |
+| **Imprimer ou PDF** | Des pages A4 en paysage |
+| **Excel** | Une ligne par élément, avec filtres et commentaire précédent |
+| **PowerPoint** | Un tableau modifiable, sur une ou plusieurs diapositives par projet, avec votre modèle si vous en avez ajouté un |
+
+- **Planning** ajoute une vue du planning avant le tableau : activités de niveau 1, plus de niveaux, toutes les activités, ou sans planning. Dans PowerPoint, chaque projet a son planning puis son tableau. Dans Excel, c'est une feuille à part.
+- **Copier** prend le tableau seul. Pour le planning, cliquez sur **Copier le planning**, puis collez l'image dessous.
+- Le reporting suit le projet choisi et la case **Sans ce qui est terminé**.
+- Un commentaire qui n'a pas été revu aujourd'hui porte sa date.
+- **Compléter** ouvre le premier élément sans commentaire.
+
+Voir aussi [Jalons](Jalons) et [À faire](A-faire).

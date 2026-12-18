@@ -11,11 +11,13 @@ Utiliser
 - [Les vues](Les-vues)
 - [Niveaux et sous-projets](Les-macros)
 - [À faire](A-faire)
+- [Revue et reporting](Revue-et-reporting)
 - [Jalons](Jalons)
 - [Le moyen et les conflits](Le-moyen-et-les-conflits)
 - [Plusieurs moyens](Plusieurs-moyens)
 - [Simulation](Simulation)
 - [Analyses](Analyses)
+- [Dossiers partagés](Dossiers-partages)
 - [Le travail en commun](Le-travail-en-commun)
 - [Exports et sauvegardes](Exports-et-sauvegardes)
 

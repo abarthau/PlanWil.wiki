@@ -16,7 +16,7 @@ Cette page répond aux questions habituelles avant une mise à disposition en en
 
 ## Droits nécessaires
 
-Les utilisateurs doivent pouvoir **lire, créer, modifier et supprimer** des fichiers dans le dossier choisi. La suppression sert à limiter le nombre de sauvegardes et à retirer le nom des personnes qui ferment PlanWil. Chaque poste ouvert écrit un très petit fichier de présence toutes les 20 secondes. PlanWil n'écrit que dans le sous-dossier `PlanWil-donnees`.
+Les utilisateurs doivent pouvoir **lire, créer, modifier et supprimer** des fichiers dans le dossier choisi. La suppression sert à limiter le nombre de sauvegardes et à retirer le nom des personnes qui ferment PlanWil. Chaque poste ouvert écrit un très petit fichier de présence toutes les 20 secondes. PlanWil n'écrit que dans le sous-dossier `PlanWil-donnees`, avec deux exceptions, dans le dossier de `PlanWil.html` et sur demande d'un utilisateur : la mise à jour et la liste des [dossiers partagés](Dossiers-partages).
 
 Pour un planning en lecture seule, il n'y a pas de mode prévu : diffusez un export PDF ou PNG.
 
@@ -48,7 +48,7 @@ En HTTP simple, l'accès au dossier ne fonctionne pas : le navigateur l'exige en
 
 ### Vérifier l'absence d'envoi
 
-La page contient une politique de sécurité (CSP) que le navigateur applique : `default-src 'none'`, et `connect-src` limité à `api.github.com` et `raw.githubusercontent.com`. Les images et les scripts distants sont refusés. Vous pouvez bloquer ces deux adresses au pare-feu : tout fonctionne, sauf la recherche de mise à jour.
+La page contient une politique de sécurité (CSP) que le navigateur applique : `default-src 'none'`, et `connect-src` limité à `api.github.com` et `raw.githubusercontent.com`. Les images et les scripts distants sont refusés. Seule une feuille de style du même dossier est acceptée, pour lire la liste des dossiers partagés. Vous pouvez bloquer ces deux adresses au pare-feu : tout fonctionne, sauf la recherche de mise à jour.
 
 ## Sauvegarde
 
@@ -56,4 +56,4 @@ Incluez le dossier dans vos sauvegardes habituelles. PlanWil garde en plus ses p
 
 ## Déployer et mettre à jour
 
-Placez une seule copie de `PlanWil.html` sur le partage, de préférence dans un dossier en lecture seule, et un raccourci vers elle sur les postes. Pour mettre à jour, remplacez ce fichier. Tout le monde doit utiliser la même version : une version plus ancienne ignore les informations qu'elle ne connaît pas, comme les macro-activités.
+Placez une seule copie de `PlanWil.html` sur le partage, de préférence dans un dossier en lecture seule, et un raccourci vers elle sur les postes. Pour mettre à jour, remplacez ce fichier. Dans ce cas, c'est une personne ayant le droit d'y écrire qui [partage les dossiers de travail](Dossiers-partages) ; les autres voient la liste. Tout le monde doit utiliser la même version : une version plus ancienne ignore les informations qu'elle ne connaît pas, comme les macro-activités.

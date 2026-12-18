@@ -23,6 +23,8 @@ npm run test:e2e
 | `src/engine.js` | Calculs, sans lien avec l'écran : calendrier, liens, conflits, résolution, chemin critique, modèles, journal |
 | `src/store.js` | Données partagées : fusion, annulation, simulation, fichiers du dossier |
 | `src/pptx.js`, `src/xlsx.js` | Exports PowerPoint et Excel, sans bibliothèque externe |
+| `src/texte.js` | Commentaires mis en forme : texte brut et mise en forme à part, sans balise |
+| `src/ortho.js`, `src/dico-fr.js` | Correcteur local et dictionnaire ; `node outils/dictionnaire.js <dossier>` fabrique le second à partir du paquet npm `dictionary-fr` |
 | `src/app.js` | Interface |
 | `src/style.css` | Mise en forme ; les couleurs viennent des apparences définies dans `app.js` |
 
@@ -43,6 +45,10 @@ Deux postes n'écrivent donc jamais dans le même fichier, et tous arrivent au m
 ## Éléments copiés d'un planning à l'autre
 
 `copyShared` (dans `src/store.js`) copie les éléments choisis. Un arrêt garde son identifiant dans tous les plannings : c'est ce qui permet de le mettre à jour sans doublon. Pour écrire dans un autre planning, PlanWil l'ouvre comme d'habitude et n'écrit que le fichier de ce poste.
+
+## Dossiers partagés
+
+Une page ouverte en `file://` ne peut pas lire un fichier voisin, sauf une feuille de style. La liste est donc une variable CSS, `--planwil-partages`, dans `PlanWil-partages.css` : du JSON encodé, lu par `pubLoad` puis contrôlé par `pubClean`. La feuille est retirée de la page aussitôt lue. `seenFrom` traduit un emplacement quand deux postes n'ont pas la même lettre de lecteur, en comparant l'adresse de `PlanWil.html` sur chacun.
 
 ## Politique de sécurité
 

@@ -21,6 +21,8 @@ Si vous préparez l'installation pour toute une équipe, voir [Pour le service i
 
 Chaque collègue fait de même et choisit **le même dossier** : c'est ce qui vous fait travailler sur le même planning.
 
+Pour éviter à chacun de chercher ce dossier, la première personne peut le [partager](Dossiers-partages) : il apparaît alors sur la page d'accueil de ses collègues.
+
 Pour essayer sans rien enregistrer, cliquez sur **Essayer avec un exemple**.
 
 ## Les fois suivantes
