@@ -23,7 +23,7 @@ Cette page dit précisément quelles données PlanWil enregistre, où, sous quel
 | --- | --- | --- |
 | Projets, activités, dates, liens, notes, avancement | Dossier partagé, fichiers `poste-….json` | Texte |
 | Nom de chaque utilisateur | Dossier partagé, dans son fichier `poste-….json` | Texte, tel que saisi |
-| Journal : qui a changé quoi, et quand | Dossier partagé, dans le même fichier | Les 300 dernières modifications de chaque poste |
+| Journal : qui a changé quoi, et quand, avec les valeurs d'avant et d'après (textes, notes et photos compris) | Dossier partagé, dans le même fichier | Les 300 dernières modifications de chaque poste |
 | Photos du moyen et des projets | Dossier partagé, à l'intérieur des fichiers `poste-….json` | Image réduite à 160 × 160 pixels |
 | Logo | Au même endroit | Image réduite à 480 × 200 pixels au plus |
 | Personnes présentes | Dossier partagé, `present-….json` | Nom de l'utilisateur ; le fichier s'efface à la fermeture |
@@ -59,13 +59,27 @@ Deux personnes n'écrivent donc jamais dans le même fichier : pas de verrou, et
 
 ### Les images
 
-Une photo ou un logo est réduit et redessiné par votre navigateur, puis inscrit dans le planning, sous forme de texte. Le fichier d'origine n'est ni copié ni modifié. Les informations cachées qu'il contient, comme le lieu et la date de prise de vue, ne sont **pas** conservées.
+Une photo ou un logo est réduit et redessiné par votre navigateur, puis inscrit dans le planning, sous forme de texte. Le fichier d'origine n'est ni copié ni modifié.
+
+1. **Réduire et redessiner.** Le navigateur ouvre l'image sur votre poste et en peint une petite copie : 160 × 160 pixels pour une photo, 480 × 200 au plus pour un logo. Seuls les points de couleur passent dans la copie. Les informations cachées du fichier, comme le lieu et la date de prise de vue, ne sont **pas** conservées.
+2. **Transformer en texte.** Une image est une suite de nombres, et des nombres peuvent s'écrire avec des lettres. Le navigateur convertit la petite copie en caractères ordinaires, avec une méthode standard nommée Base64. Pour l'afficher, il fait la conversion inverse.
+
+Dans le fichier du planning, une photo ressemble donc à ceci, sur plusieurs milliers de caractères :
+
+```
+data:image/jpeg;base64,/9j/4AAQSkZJRgABAQ…
+```
+
+L'image est ainsi rangée avec le reste du planning, sans fichier séparé à perdre, et sans passer par Internet. Une image dont le texte serait trop long (environ 90 000 caractères) est refusée.
+
+- **Ce n'est pas un chiffrement.** Toute personne qui a accès au dossier partagé peut retrouver l'image.
+- **La réduction est définitive.** La photo d'origine ne peut pas être reconstituée : gardez votre fichier.
 
 Un modèle PowerPoint, lui, est copié tel quel. Vérifiez ce qu'il contient avant de l'ajouter.
 
 ### Ce qui n'est pas effacé tout de suite
 
-- Le contenu d'une activité supprimée disparaît du planning, mais le journal peut encore citer son nom, et les sauvegardes la contiennent jusqu'à leur remplacement.
+- Le contenu d'une activité supprimée disparaît du planning, mais le journal peut encore citer son nom et garder son contenu, pour permettre de la rétablir, et les sauvegardes la contiennent jusqu'à leur remplacement.
 - La base d'activités garde le nom, la durée et les notes des activités supprimées, pour les proposer de nouveau. Pour ne plus voir une proposition : cliquez sur l'état du planning, tout en bas à gauche, puis **Activités enregistrées**. Elle est alors masquée, mais reste dans le fichier.
 
 ## Ce qui reste dans votre navigateur

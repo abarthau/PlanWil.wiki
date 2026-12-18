@@ -127,7 +127,7 @@ Non. Même ancien, un fichier `poste-….json` peut contenir une partie du plann
 
 ### Quelqu'un a supprimé un projet
 
-Il peut l'annuler avec Ctrl + Z, tant qu'il n'a pas fermé PlanWil. Sinon, rechargez une copie avec **Menu**, **Sauvegardes**. Le **Journal**, dans le même menu, indique qui a fait quoi.
+Ouvrez **Menu**, **Journal**, et cliquez sur **Supprimer…** au bout de la ligne : l'action et ses conséquences sont retirées, sans toucher au reste. Voir [Supprimer une action](Le-travail-en-commun#supprimer-une-action). Pour revenir plus loin en arrière, rechargez une copie avec **Menu**, **Sauvegardes**.
 
 ## Outlook et Internet
 

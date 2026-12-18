@@ -34,6 +34,8 @@ Le planning est découpé en petites valeurs, par exemple le nom d'une activité
 - Toutes les 4 secondes, il lit les fichiers des autres qui ont changé.
 - Pour chaque valeur, la plus récente l'emporte.
 
+Chaque ligne du journal (`log`) garde les valeurs d'avant et d'après (`ch`). Supprimer une action (`Replica.remove`) écrit une nouvelle modification qui remet les valeurs d'avant, sauf celles changées depuis, puis recalcule les dates décalées par les liens. La nouvelle ligne désigne celle qu'elle remplace (`rm`) : le fichier d'un autre poste n'est jamais modifié.
+
 La présence passe par un fichier `present-….json` par poste, rafraîchi toutes les 20 secondes et ignoré après 100 secondes. Les âges se mesurent avec l'horloge du partage, car celles des postes peuvent différer.
 
 Deux postes n'écrivent donc jamais dans le même fichier, et tous arrivent au même résultat quel que soit l'ordre de lecture.

@@ -28,6 +28,20 @@ Ctrl + Z n'annule que vos propres modifications. Si un collègue a changé le m�
 
 **Journal**, dans le **Menu** à gauche, montre qui a changé quoi, et quand. Cherchez un nom, une activité ou un projet, et cliquez sur une ligne pour aller à l'activité. Chaque poste garde ses 300 dernières modifications.
 
+### Supprimer une action
+
+1. Dans le **Journal**, cliquez sur **Supprimer…**, au bout de la ligne.
+2. PlanWil liste ce qui va changer : la valeur d'avant revient, et les activités que cette action avait décalées reprennent leur place.
+3. Confirmez avec **Supprimer cette action**. Les collègues voient le résultat en quelques secondes.
+
+Vous pouvez supprimer une action ancienne sans toucher aux suivantes, et aussi l'action d'un collègue.
+
+- **Ce qui a été modifié depuis est gardé.** Si quelqu'un a renommé l'activité après vous, son nom reste. PlanWil l'indique avant de valider.
+- **Supprimer la création d'un projet supprime aussi ce qu'on y a ajouté ensuite.** Le nombre d'activités concernées est affiché en rouge.
+- **Rien n'est perdu.** Une ligne « Action supprimée » prend la place de l'ancienne, avec le nom de son auteur et un lien **Rétablir…**. Ctrl + Z fonctionne aussi.
+- **Les lignes sans « Supprimer » ne peuvent plus l'être** : elles viennent d'une version précédente de PlanWil, ou sont trop anciennes. Le détail des dernières actions de chaque poste est gardé jusqu'à 400 000 caractères, soit en général la totalité des 300 lignes ; les photos et les gros imports en occupent davantage. Dans ce cas, rechargez une copie avec **Menu**, **Sauvegardes**.
+- **Pendant une simulation**, la suppression n'est pas proposée : appliquez ou abandonnez d'abord la simulation.
+
 ## Si le réseau coupe
 
 PlanWil affiche **Non synchronisé**. Continuez à travailler : vos modifications restent sur votre poste et partent dès que le partage revient.
