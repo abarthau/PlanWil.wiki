@@ -33,6 +33,17 @@ Cliquez sur **Exporter**, en haut à droite. Réglez l'export à gauche : l'aper
 
 Le logo, la date et le nom figurent sur l'image, le PDF et la présentation. La vue et la période s'appliquent à tous les formats, le détail à tous sauf l'agenda.
 
+### Où vont les fichiers
+
+Excel, PowerPoint, agenda, image et CSV sont enregistrés dans le **dossier de travail**, celui que vous avez choisi pour ce planning, à côté de `PlanWil-donnees`. Un message indique le nom du fichier.
+
+- Un fichier existant n'est jamais remplacé : le suivant s'appelle « … (2) ».
+- Vos collègues qui ont accès au dossier voient ces fichiers. Ne les y laissez pas s'ils ne sont pas pour eux.
+- Pour les recevoir dans vos téléchargements : **Plutôt dans mes téléchargements**, dans la fenêtre d'export, ou **Réglages**, **Exports**. Ce choix reste sur votre poste.
+- Pour un PDF, c'est la fenêtre d'impression qui demande où l'enregistrer.
+- Sans dossier ouvert (exemple, export de plusieurs plannings depuis la page d'accueil), ou si le dossier n'est pas accessible, le fichier va dans vos téléchargements.
+- PlanWil n'efface jamais ces fichiers : triez-les de temps en temps.
+
 ### Commencer à aujourd'hui
 
 Cochez cette case pour un planning tourné vers la suite :

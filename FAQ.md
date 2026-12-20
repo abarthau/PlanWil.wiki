@@ -18,6 +18,14 @@ Vous êtes dans l'exemple. Cliquez sur cette mention, puis sur **Enregistrer dan
 
 Le dossier partagé ne répond pas. Vos modifications restent sur votre poste et partiront à son retour. N'effacez pas les données du navigateur d'ici là.
 
+### Un message en anglais parle de « state cached in an interface object »
+
+Il vient de la version 1.1.0 ou plus ancienne. Un fichier du dossier partagé a changé pendant que PlanWil le lisait, ce qui arrive à plusieurs. Vos modifications restent sur votre poste et partent à l'essai suivant. La version 1.2.0 corrige ce défaut : remplacez `PlanWil.html` pour tout le monde.
+
+### Des fichiers « .crswap » sont dans le dossier
+
+Le navigateur les crée pendant un enregistrement, puis les retire. Il peut en rester si une écriture a été interrompue. PlanWil les ignore. Vous pouvez les supprimer quand personne n'a le planning ouvert.
+
 ### Deux plannings récents ont le même nom de dossier
 
 Le navigateur ne donne pas à PlanWil le chemin complet. Donnez un nom clair à chaque moyen : il s'affiche dans la liste.

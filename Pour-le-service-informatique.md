@@ -34,7 +34,7 @@ La recherche de mise à jour contacte `api.github.com`, puis `raw.githubusercont
 
 Les droits sont ceux du partage : qui peut écrire dans le dossier peut modifier tout le planning. Les fichiers ne sont pas chiffrés et les noms sont déclaratifs.
 
-La page [Sécurité](Securite) détaille les protections, les limites, les bonnes pratiques et la vérification du fichier téléchargé.
+La page [Sécurité](Securite) détaille les protections, les limites, les bonnes pratiques et la vérification du fichier téléchargé. Les contrôles faits par GitHub avant chaque version sont dans [Tests avant publication](Tests-avant-publication).
 
 ### Les données dans le navigateur
 

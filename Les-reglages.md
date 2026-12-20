@@ -63,6 +63,8 @@ Décochez **Copier le planning à intervalles réguliers** pour arrêter. Pour r
 
 ![Réglages des exports](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/reglages-exports.png)
 
+**Enregistrer les fichiers** : dans le dossier de travail, par défaut, ou dans vos téléchargements.
+
 Ce que contiennent vos exports : logo, date du jour, nom de la personne, légende, liens, chemin critique, pied de page, détail, échelle et papier. PlanWil y garde aussi les choix de votre dernier export. Ces choix ne changent que votre poste. Voir [Exports et sauvegardes](Exports-et-sauvegardes).
 
 ## Aide

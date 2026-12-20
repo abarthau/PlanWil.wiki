@@ -5,7 +5,7 @@
 
 ## Installer
 
-1. Téléchargez [`PlanWil.html`](https://github.com/abarthau/PlanWil/blob/main/PlanWil.html) avec le bouton « Download raw file ».
+1. Téléchargez [`PlanWil.html`](https://github.com/abarthau/PlanWil/releases/latest/download/PlanWil.html), la dernière version publiée.
 2. Copiez-le dans le dossier partagé.
 3. Ouvrez-le avec Edge ou Chrome.
 

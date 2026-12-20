@@ -29,5 +29,6 @@ Consulter
 - [FAQ](FAQ)
 - [Où sont vos données](Protection-des-donnees)
 - [Sécurité](Securite)
+- [Tests avant publication](Tests-avant-publication)
 - [Service informatique](Pour-le-service-informatique)
 - [Développeurs](Pour-les-developpeurs)

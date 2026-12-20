@@ -7,15 +7,7 @@ Cette page dit précisément quelles données PlanWil enregistre, où, sous quel
 - **Un seul accès à Internet existe** : lire sur GitHub le numéro de la dernière version. Il se désactive dans **Réglages**, **À propos**.
 - **La sécurité du planning est celle du dossier.** Les fichiers ne sont pas chiffrés : qui peut lire le dossier peut lire le planning.
 
-```
-  PC de Marie                    Dossier partagé                   PC de Paul
- ┌──────────────┐          ┌──────────────────────────┐          ┌──────────────┐
- │ Edge, Chrome │ ───────► │ PlanWil-donnees          │ ◄─────── │ Edge, Chrome │
- │ PlanWil.html │ ◄─────── │  poste-marie… poste-paul…│ ───────► │ PlanWil.html │
- └──────┬───────┘          └──────────────────────────┘          └──────────────┘
-        │
-        └──► GitHub : « quelle est la dernière version ? » (facultatif, sans aucune donnée du planning)
-```
+![Marie et Paul écrivent chacun leur fichier dans le dossier partagé et lisent ceux des autres. Seule la recherche de mise à jour, facultative, va sur Internet, chez GitHub, sans aucune donnée du planning.](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/donnees-trajet.png)
 
 ## Ce qui est enregistré, et où
 
@@ -34,7 +26,7 @@ Cette page dit précisément quelles données PlanWil enregistre, où, sous quel
 | Mots ajoutés au correcteur | Votre navigateur | Texte |
 | Liste de vos plannings récents | Votre navigateur | Nom du dossier, du moyen et des projets, photo du moyen |
 | Copie de travail de vos propres modifications | Votre navigateur | Pour ne rien perdre si le réseau coupe |
-| Fichiers exportés | Là où votre navigateur range ses téléchargements | Excel, PowerPoint, PDF, image, CSV ou agenda |
+| Fichiers exportés | Dossier de travail par défaut, visible par vos collègues ; ou vos téléchargements, au choix. Le PDF va là où vous l'enregistrez | Excel, PowerPoint, PDF, image, CSV ou agenda |
 
 Dans l'exemple, ou tant que vous n'avez pas choisi de dossier, rien n'est enregistré : fermer la page efface tout.
 

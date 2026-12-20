@@ -6,7 +6,7 @@
 
 Projet par projet, les jalons viennent d'abord, puis les activités de premier niveau. Les sous-activités n'y figurent pas.
 
-1. Choisissez un projet en haut de la page, ou gardez **Tous les projets**.
+1. En haut de la page, cochez un ou plusieurs projets, ou gardez **Tous les projets**. Cocher un projet coche aussi ses sous-projets ; vous pouvez ensuite en retirer.
 2. Modifiez les dates et l'avancement si besoin. Pour un jalon : la date, la probabilité et la case **Atteint**.
 3. Écrivez le **Commentaire d'avancement** : ce qui est fait, ce qui bloque, la suite.
 4. Cliquez sur **Valider et suivant**, ou Ctrl + Entrée.
@@ -61,9 +61,35 @@ Cliquez sur **Reporting**, en haut de la page.
 | **Excel** | Une ligne par élément, avec filtres et commentaire précédent |
 | **PowerPoint** | Un tableau modifiable, sur une ou plusieurs diapositives par projet, avec votre modèle si vous en avez ajouté un |
 
-- **Planning** ajoute une vue du planning avant le tableau : activités de niveau 1, plus de niveaux, toutes les activités, ou sans planning. Dans PowerPoint, chaque projet a son planning puis son tableau. Dans Excel, c'est une feuille à part.
+### Personnaliser la sortie
+
+Le bouton **Personnaliser** ouvre les réglages. L'aperçu change aussitôt.
+
+![Personnaliser le reporting](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/reporting-reglages.png)
+
+| Réglage | Choix |
+| --- | --- |
+| **Lignes** | Jalons, activités |
+| **Garder** | Toutes les lignes, celles avec un commentaire, en retard, ou vues aujourd'hui |
+| **Échéance** | Toutes, ou ce qui finit d'ici 2 semaines, 1 mois ou 3 mois, retards compris |
+| **Ordre** | Celui du planning, par date de fin, ou par date avec les jalons mêlés aux activités |
+| **Colonnes** | Dates, avancement, état, commentaire, commentaire précédent |
+| **Titre** | Remplace « Reporting ». Dans PowerPoint, chaque diapositive garde le nom du projet |
+| **Texte** | Petit, normal ou grand, sauf dans Excel |
+| **Papier (PDF)** | A4 ou A3, paysage ou portrait |
+| **En-tête** | Date du jour, nom de la personne |
+
+- La colonne **Commentaire** prend toute la place que les autres laissent. Retirez une colonne pour l'élargir encore.
+- Le nom et les dates restent sur une seule ligne. Seul un nom très long passe à la ligne, pour laisser assez de place au commentaire. En A4 portrait avec un grand texte, les dates peuvent aussi passer sur deux lignes : retirez une colonne pour l'éviter.
+- Un projet sans aucune ligne retenue n'apparaît pas, son planning non plus.
+- Ces réglages restent sur votre poste. **Réinitialiser** remet ceux d'origine.
+
+### Bon à savoir
+
+- **Planning** ajoute une vue du planning avant le tableau : activités de niveau 1, plus de niveaux, toutes les activités, ou sans planning. À l'écran, à l'impression et dans PowerPoint, chaque projet a son planning, suivi aussitôt de sa synthèse (jalons, activités, commentaires). Ses sous-projets sont regroupés avec lui. Dans Excel, le planning est une feuille à part.
 - **Copier** prend le tableau seul. Pour le planning, cliquez sur **Copier le planning**, puis collez l'image dessous.
-- Le reporting suit le projet choisi et la case **Sans ce qui est terminé**.
+- Avec plusieurs projets, **Copier son planning** et **Copier sa synthèse**, au-dessus de chacun, servent à composer un message projet par projet.
+- Le reporting suit les projets choisis et la case **Sans ce qui est terminé**.
 - Un commentaire qui n'a pas été revu aujourd'hui porte sa date.
 - **Compléter** ouvre le premier élément sans commentaire.
 

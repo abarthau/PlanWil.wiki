@@ -33,6 +33,32 @@ Décaler une activité repousse celles qui en dépendent : vérifiez qu'aucun no
 
 Pour régler tous les conflits d'un coup, voir [Simulation](Simulation).
 
+## Voir seulement les activités en conflit
+
+Cliquez sur **Conflits**, dans la liste de gauche. Cette ligne n'apparaît que s'il y a des conflits.
+
+![La vue des conflits](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/vue-conflits.png)
+
+- Les activités en conflit sont en couleurs vives, entourées de rouge.
+- Leur contexte est estompé : leurs macro-activités, et les activités directement liées, avant ou après, même dans un autre projet.
+- En bas, la liste des conflits avec les mêmes boutons que dans la vue du moyen.
+- Vous pouvez déplacer les barres et modifier les dates comme ailleurs.
+- Une activité sortie de conflit porte la mention **réglé** et reste affichée, pour que vous gardiez le fil. **Retirer les activités réglées**, en haut, les enlève.
+
+Les projets et macro-activités repliés dans cette vue ne changent rien aux autres. Un export lancé d'ici propose tous les projets.
+
+## Ignorer une indisponibilité
+
+Une activité peut parfois avoir lieu pendant une période où le moyen est indisponible. Cliquez sur **Ignorer**, dans la liste des conflits, ou sur **Ignorer ce conflit** dans le panneau de l'activité.
+
+- L'activité garde ses dates et le conflit n'est plus compté, pour tous les utilisateurs.
+- Si plusieurs activités croisent la même période, **Ignorer pour les…** les traite ensemble.
+- Les conflits ignorés restent listés sous **Ignorés**, avec un bouton **Ne plus ignorer**.
+- La résolution automatique laisse l'activité pendant cette période.
+- **Si les dates de l'indisponibilité changent, le conflit est de nouveau signalé** : la situation est à revoir.
+
+Seul un conflit avec une indisponibilité peut être ignoré. Pour deux projets qui se gênent, déplacez l'une des activités, ou cochez **Réservation à confirmer**.
+
 ## Trouver un créneau
 
 ![Trouver un créneau et placer une activité](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/creneau.gif)

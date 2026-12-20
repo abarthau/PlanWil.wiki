@@ -23,7 +23,7 @@ Cette page décrit comment PlanWil protège vos données, ce qu'il ne protège p
 | Une saisie envoyée par le correcteur du navigateur | Le correcteur et les suggestions du navigateur sont désactivés. PlanWil utilise un dictionnaire intégré à la page, sans connexion |
 | Une perte de données | Chaque poste n'écrit que son fichier ; une copie complète est faite toutes les 10 minutes si le planning a changé (réglable), chaque jour, avant chaque simulation appliquée et avant chaque copie depuis un autre planning |
 
-Ces protections sont vérifiées par des tests automatiques, dans `test/securite.js`.
+Ces protections sont vérifiées automatiquement avant chaque publication : voir [Tests avant publication](Tests-avant-publication).
 
 ## Ce que PlanWil ne protège pas
 

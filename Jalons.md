@@ -45,6 +45,8 @@ Cliquez sur **Jalons**, en haut de l'écran (un losange si l'écran est étroit)
 
 Un tableau réunit tous les jalons, projet par projet, avec leur date, leur type, leur probabilité, leur état et une note. **Par date** les range plutôt mois par mois. **Afficher la frise** ajoute un schéma au-dessus : une ligne par projet.
 
+**Replier un projet** : la flèche ▾ devant son nom masque ses jalons. Sa ligne indique alors leur nombre, le prochain et ceux en retard. **Tout replier** et **Tout déplier** agissent sur tous les projets affichés ; un sous-projet se replie séparément. Ce choix est gardé sur votre poste et ne change ni la frise, ni l'export.
+
 Pour un seul projet : menu **Options** du projet, puis **Voir ses jalons**.
 
 - **Filtrer** : par type, par état (à venir, en retard, atteint) et par projet. Choisir un projet inclut ses sous-projets.

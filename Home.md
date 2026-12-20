@@ -38,6 +38,7 @@ L'outil tient dans un seul fichier, `PlanWil.html`, à ouvrir dans Microsoft Edg
 - [Les réglages](Les-reglages)
 - [Où sont vos données](Protection-des-donnees) : ce qui est enregistré, où, et comment l'effacer.
 - [Sécurité](Securite) : protections, limites et bonnes pratiques.
+- [Tests avant publication](Tests-avant-publication) : ce que GitHub vérifie avant chaque version.
 - [Raccourcis](Raccourcis)
 - [Vocabulaire](Vocabulaire)
 - [FAQ](FAQ)
