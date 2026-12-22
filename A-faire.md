@@ -19,6 +19,6 @@ Cliquez sur un nom pour ouvrir l'activité dans son projet.
 
 ## Filtrer et diffuser
 
-En haut de la page, choisissez le nombre de semaines, un projet, ou seulement ce qui occupe le moyen. **Imprimer ou PDF** et **Excel** reprennent ce qui est affiché : pratique pour une réunion. La version imprimée a une case à cocher devant chaque activité.
+En haut de la page, choisissez le nombre de semaines, un projet, un responsable (ou les activités sans responsable), ou seulement ce qui occupe le moyen. **Imprimer ou PDF** et **Excel** reprennent ce qui est affiché : pratique pour une réunion. La version imprimée a une case à cocher devant chaque activité.
 
 Pour les seuls jalons, voir [Jalons](Jalons).

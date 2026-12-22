@@ -8,7 +8,7 @@ Cliquez sur **Exporter**, en haut à droite. Réglez l'export à gauche : l'aper
 
 | Choix | Effet |
 | --- | --- |
-| **Vue** | Le moyen, tous les projets, les projets cochés ou un seul projet |
+| **Vue** | Le moyen, tous les projets, des projets au choix, ou un seul projet. Avec **Projets au choix**, cochez ceux à exporter ; cocher un projet coche ses sous-projets |
 | **Détail** | Comme à l'écran, projets seulement, macro-activités, jusqu'au niveau 2, 3 ou 4 s'ils existent, ou toutes les activités |
 | **Échelle** | Comme à l'écran, jours, semaines, mois, ou ajustée à la page |
 | **Papier** | A4 ou A3, paysage ou portrait, pour le PDF |
@@ -40,6 +40,7 @@ Excel, PowerPoint, agenda, image et CSV sont enregistrés dans le **dossier de t
 - Un fichier existant n'est jamais remplacé : le suivant s'appelle « … (2) ».
 - Vos collègues qui ont accès au dossier voient ces fichiers. Ne les y laissez pas s'ils ne sont pas pour eux.
 - Pour les recevoir dans vos téléchargements : **Plutôt dans mes téléchargements**, dans la fenêtre d'export, ou **Réglages**, **Exports**. Ce choix reste sur votre poste.
+- **Ouvrir après l'export** (dans la fenêtre d'export, ou **Réglages**, **Exports**) : Excel, PowerPoint et l'agenda s'ouvrent juste après l'export. Le navigateur ne peut pas ouvrir un fichier du dossier de travail. Une copie passe donc aussi par vos téléchargements, et Edge propose **Ouvrir le fichier**. Pour qu'Edge l'ouvre sans demander, cliquez sur **…** à côté du fichier téléchargé, puis **Toujours ouvrir les fichiers de ce type**, une fois pour Excel et une fois pour PowerPoint.
 - Pour un PDF, c'est la fenêtre d'impression qui demande où l'enregistrer.
 - Sans dossier ouvert (exemple, export de plusieurs plannings depuis la page d'accueil), ou si le dossier n'est pas accessible, le fichier va dans vos téléchargements.
 - PlanWil n'efface jamais ces fichiers : triez-les de temps en temps.

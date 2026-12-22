@@ -12,6 +12,7 @@ Cette page décrit comment PlanWil protège vos données, ce qu'il ne protège p
 | --- | --- |
 | Du code caché dans un nom, une note ou un fichier du planning | Tous les textes sont affichés comme du texte, jamais exécutés |
 | Un script ajouté à la page | Une politique de sécurité (CSP) n'autorise que les scripts de PlanWil, reconnus à leur empreinte SHA-256 |
+| Un texte transformé en HTML ou en code | Trusted Types : le navigateur le refuse. Le texte collé dans un commentaire et le XML d'un modèle PowerPoint sont lus dans un document inerte ; du texte collé, seul ce que PlanWil reconnaît est recréé |
 | Un envoi de données vers un autre site | La même politique bloque toute connexion, sauf vers `api.github.com` et `raw.githubusercontent.com` |
 | Un fichier du planning abîmé ou falsifié | Chaque valeur lue est contrôlée et ramenée au type attendu ; les dates absurdes sont écartées |
 | Une image piégée | Seules les images PNG, JPG et WebP intégrées sont acceptées ; un logo SVG est converti en PNG |
@@ -66,6 +67,13 @@ Décembre 2026, par relecture du code et tests automatiques. Ce n'est pas un aud
 - **Corrigé** : les exports **Jalons** portaient toujours le nom de l'utilisateur. Ils suivent maintenant l'option **Nom de la personne**.
 - **Constaté** : le partage des données locales entre fichiers HTML d'un même navigateur. C'est une règle du navigateur ; elle est décrite plus haut, avec les moyens de s'en protéger.
 - **Outils de développement** : `npm audit` ne signale aucune faille connue.
+
+## Contrôle fait pour la version 1.4.0
+
+Décembre 2026, d'après le guide de l'ANSSI sur la sécurité côté navigateur : voir la [grille ANSSI](Grille-ANSSI). Ce n'est pas un audit par un organisme indépendant.
+
+- **Ajouté** : Trusted Types, styles autorisés par leur empreinte, mode strict dans tous les fichiers.
+- **Ajouté** : un test par recommandation applicable, la comparaison de Preact et HTM avec la version officielle, l'analyse CodeQL et la note OpenSSF Scorecard.
 
 ## Contrôle fait pour la version 1.0.0
 

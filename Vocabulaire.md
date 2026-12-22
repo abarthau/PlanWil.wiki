@@ -3,6 +3,7 @@
 | **Activité** | Une tâche d'un projet, avec un début, une durée et une fin |
 | **Avancement** | Part de l'activité déjà faite, de 0 à 100 % |
 | **Chemin critique** | Les activités dont le moindre retard décale la fin du projet |
+| **Configuration** | Un aménagement du moyen (réunion, formation…). Passer de l'une à l'autre demande une tâche de changement |
 | **Conflit** | Le moyen est demandé par deux projets le même jour, ou pendant une indisponibilité |
 | **Créneau** | Une période où le moyen est libre |
 | **Délai** | Nombre de jours ouvrés à attendre entre deux activités liées |

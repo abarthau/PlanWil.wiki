@@ -48,12 +48,14 @@ En HTTP simple, l'accès au dossier ne fonctionne pas : le navigateur l'exige en
 
 ### Vérifier l'absence d'envoi
 
-La page contient une politique de sécurité (CSP) que le navigateur applique : `default-src 'none'`, et `connect-src` limité à `api.github.com` et `raw.githubusercontent.com`. Les images et les scripts distants sont refusés. Seule une feuille de style du même dossier est acceptée, pour lire la liste des dossiers partagés. Vous pouvez bloquer ces deux adresses au pare-feu : tout fonctionne, sauf la recherche de mise à jour.
+La page contient une politique de sécurité (CSP) que le navigateur applique : `default-src 'none'`, et `connect-src` limité à `api.github.com` et `raw.githubusercontent.com`. Les images et les scripts distants sont refusés ; les scripts et la feuille de style de PlanWil ne sont acceptés que s'ils correspondent à leur empreinte, et Trusted Types interdit de transformer un texte en HTML ou en code. Le détail, recommandation par recommandation, est dans la [grille ANSSI](Grille-ANSSI). Seule une feuille de style du même dossier est acceptée, pour lire la liste des dossiers partagés. Vous pouvez bloquer ces deux adresses au pare-feu : tout fonctionne, sauf la recherche de mise à jour.
 
 ## Sauvegarde
 
 Incluez le dossier dans vos sauvegardes habituelles. PlanWil garde en plus ses propres copies : voir [Exports et sauvegardes](Exports-et-sauvegardes).
 
 ## Déployer et mettre à jour
+
+Attention : ouvert depuis un lecteur réseau (`file://serveur/…`), Edge peut ne pas afficher sa demande d'accès aux dossiers, et le planning ne s'ouvre pas. Préférez alors une copie sur chaque poste, ou une publication sur l'intranet en HTTPS.
 
 Placez une seule copie de `PlanWil.html` sur le partage, de préférence dans un dossier en lecture seule, et un raccourci vers elle sur les postes. Pour mettre à jour, remplacez ce fichier. Dans ce cas, c'est une personne ayant le droit d'y écrire qui [partage les dossiers de travail](Dossiers-partages) ; les autres voient la liste. Tout le monde doit utiliser la même version : une version plus ancienne ignore les informations qu'elle ne connaît pas, comme les macro-activités.

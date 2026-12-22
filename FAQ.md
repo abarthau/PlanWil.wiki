@@ -10,6 +10,10 @@ Firefox et Safari ne permettent pas d'enregistrer dans un dossier. Ouvrez `PlanW
 - Recommencez et acceptez la demande d'autorisation du navigateur.
 - Si rien n'y fait, votre entreprise bloque peut-être cette fonction du navigateur. Montrez la page [Pour le service informatique](Pour-le-service-informatique).
 
+### Je clique sur un planning récent et rien ne se passe
+
+La ligne devient grise, puis plus rien. PlanWil attend l'accord d'Edge pour ouvrir le dossier, mais Edge n'affiche pas sa demande. Cela arrive quand `PlanWil.html` est ouvert depuis un lecteur réseau. Copiez-le sur votre poste, par exemple sur le Bureau, et ouvrez cette copie. Au bout de quelques secondes, PlanWil affiche aussi un message.
+
 ### Il est écrit « Non enregistré »
 
 Vous êtes dans l'exemple. Cliquez sur cette mention, puis sur **Enregistrer dans un dossier partagé** pour garder votre travail.

@@ -52,7 +52,12 @@ Une page ouverte en `file://` ne peut pas lire un fichier voisin, sauf une feuil
 
 ## Politique de sécurité
 
-`build.js` calcule l'empreinte de chaque script et l'inscrit dans la politique de sécurité (CSP) de la page. Un script modifié à la main dans `PlanWil.html` ne s'exécute donc pas : changez `src/`, puis reconstruisez.
+`build.js` calcule l'empreinte de chaque script et l'inscrit dans la politique de sécurité (CSP) de la page. Un script modifié à la main dans `PlanWil.html` ne s'exécute donc pas : changez `src/`, puis reconstruisez. La feuille de style est autorisée de la même façon.
+
+- **Trusted Types** : aucune affectation à `innerHTML`, `insertAdjacentHTML` ou `document.write`. Construisez avec Preact ou le DOM. Deux règles seulement, chacune nommée `TT` dans son fichier : `planwil-colle` (app.js) pour le collage dans les commentaires, `planwil-modele` (pptx.js) pour lire un modèle PowerPoint.
+- **Styles** : pas d'attribut `style` posé par `setAttribute`. Utilisez la propriété `style` d'un élément (Preact le fait pour `style=`).
+- **Tests** : `test/anssi.test.js` vérifie la grille ANSSI. Pendant les tests d'interface, tout refus de la politique de sécurité fait échouer le test (`test/jour.js`).
+- **Mettre à jour HTM** : changez sa version dans `package.json`, copiez `node_modules/htm/preact/standalone.umd.js` dans `src/vendor-htm-preact.js`, puis mettez à jour l'empreinte attendue dans `test/anssi.test.js`.
 
 ## Format des fichiers
 

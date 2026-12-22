@@ -73,16 +73,26 @@ Le bouton **Personnaliser** ouvre les réglages. L'aperçu change aussitôt.
 | **Garder** | Toutes les lignes, celles avec un commentaire, en retard, ou vues aujourd'hui |
 | **Échéance** | Toutes, ou ce qui finit d'ici 2 semaines, 1 mois ou 3 mois, retards compris |
 | **Ordre** | Celui du planning, par date de fin, ou par date avec les jalons mêlés aux activités |
-| **Colonnes** | Dates, avancement, état, commentaire, commentaire précédent |
+| **Colonnes** | Dates, avancement, responsable, état, commentaire, commentaire précédent |
 | **Titre** | Remplace « Reporting ». Dans PowerPoint, chaque diapositive garde le nom du projet |
 | **Texte** | Petit, normal ou grand, sauf dans Excel |
 | **Papier (PDF)** | A4 ou A3, paysage ou portrait |
-| **En-tête** | Date du jour, nom de la personne |
+| **En-tête** | Date du jour, nom de la personne, logo (PowerPoint) |
+| **Planning joint** | Période ou début aujourd'hui, légende, liens, jalons, chemin critique, colonne des noms |
+| **Ouvrir après l'export** | Excel et PowerPoint s'ouvrent juste après l'export. Voir [Où vont les fichiers](Exports-et-sauvegardes#où-vont-les-fichiers) |
 
 - La colonne **Commentaire** prend toute la place que les autres laissent. Retirez une colonne pour l'élargir encore.
 - Le nom et les dates restent sur une seule ligne. Seul un nom très long passe à la ligne, pour laisser assez de place au commentaire. En A4 portrait avec un grand texte, les dates peuvent aussi passer sur deux lignes : retirez une colonne pour l'éviter.
 - Un projet sans aucune ligne retenue n'apparaît pas, son planning non plus.
 - Ces réglages restent sur votre poste. **Réinitialiser** remet ceux d'origine.
+
+### Favoris et aperçu
+
+- **☆ Enregistrer comme favori…**, en haut du reporting, garde la configuration du moment sous un nom : réglages de **Personnaliser**, planning joint, projets choisis, case **Sans ce qui est terminé** et modèle PowerPoint. Un clic sur son nom la reprend. Les favoris restent sur votre poste.
+![Aperçu avant l’export](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/reporting-apercu.png)
+
+- **Aperçu** montre le PDF page par page, ou les diapositives PowerPoint, avant de les créer. Avec un modèle PowerPoint, son fond et ses couleurs n'apparaissent qu'à l'ouverture dans PowerPoint.
+- Le bouton **PowerPoint** est grisé quand il n'y a aucune ligne à exporter, pendant la lecture du modèle PowerPoint, ou si ce modèle n'a pas pu être lu. Passez la souris dessus pour savoir pourquoi.
 
 ### Bon à savoir
 

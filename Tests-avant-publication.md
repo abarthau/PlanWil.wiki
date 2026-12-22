@@ -14,6 +14,18 @@ Avant chaque publication, GitHub reconstruit et teste PlanWil sur une machine ne
 
 Les mêmes contrôles ont lieu à chaque envoi de code, pas seulement pour une nouvelle version.
 
+Les recommandations de l'ANSSI pour la sécurité côté navigateur sont vérifiées une à une aux étapes 2 et 4 : voir la [grille ANSSI](Grille-ANSSI).
+
+## Analyses complémentaires
+
+Elles ne bloquent pas la publication, mais leurs alertes s'affichent dans l'onglet **Security** du dépôt.
+
+| Analyse | Quand | Ce qu'elle cherche |
+| --- | --- | --- |
+| CodeQL (GitHub) | À chaque envoi et chaque lundi | Des failles dans le code de PlanWil, et dans les fichiers qui automatisent les tests et la publication |
+| OpenSSF Scorecard | À chaque envoi et chaque lundi | Les pratiques du dépôt : droits des automatisations, outils figés par empreinte, protection de la branche principale. Note publique sur [scorecard.dev](https://scorecard.dev/viewer/?uri=github.com/abarthau/PlanWil) |
+| Dependabot | Chaque mois | Une nouvelle version des outils de test ou des automatisations : il propose la mise à jour, les tests tournent dessus, rien n'est fusionné sans accord |
+
 ## Les tests de sécurité
 
 Ils font partie de l'étape 4 et se trouvent dans [`test/securite.js`](https://github.com/abarthau/PlanWil/blob/main/test/securite.js).

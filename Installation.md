@@ -9,6 +9,8 @@
 2. Copiez-le dans le dossier partagé.
 3. Ouvrez-le avec Edge ou Chrome.
 
+> **Ouvert depuis un lecteur réseau**, Edge peut ne pas afficher sa demande d'accès au dossier : le planning ne s'ouvre pas. PlanWil vous prévient sur sa page d'accueil. Copiez alors `PlanWil.html` sur votre poste, par exemple sur le Bureau, et ouvrez cette copie. Vos plannings, eux, restent sur le réseau.
+
 ![Écran d'accueil](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/accueil.png)
 
 Si vous préparez l'installation pour toute une équipe, voir [Pour le service informatique](Pour-le-service-informatique).

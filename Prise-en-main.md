@@ -30,7 +30,7 @@ Vous l'avez oubliée ? Cochez-la après coup, sans rien taper : l'activité sél
 2. Dans le projet, cliquez dans « Ajouter une activité » et faites Ctrl + V. Ou passez par **Options**, **Coller une liste depuis Excel…**.
 3. Vérifiez l'aperçu, puis cliquez sur **Ajouter**.
 
-Le nom suffit. PlanWil reconnaît aussi la durée, le début, la fin, l'avancement, les notes et l'occupation du moyen, d'après les titres des colonnes ou leur contenu. Les dates sont lues au format français (12/01/2027).
+Le nom suffit. PlanWil reconnaît aussi la durée, le début, la fin, l'avancement, les notes, le responsable et l'occupation du moyen, d'après les titres des colonnes ou leur contenu. Les dates sont lues au format français (12/01/2027).
 
 Pour créer des sous-activités, mettez des espaces devant leur nom, décalez-les d'une colonne, ou ajoutez une colonne « Niveau ». Une liste contient 500 lignes au plus.
 
@@ -59,9 +59,11 @@ Une durée de 0 crée un **jalon**, placé en fin de journée.
 
 À la souris, glissez la barre pour la déplacer, ou son bord droit pour changer la durée. Maj + glisser entraîne aussi toutes les activités qui suivent.
 
-## Avancement et notes
+## Responsable, avancement et notes
 
-Cliquez sur une activité pour ouvrir son panneau. Vous pouvez y régler l'**avancement** et écrire des **notes**. L'avancement du projet, affiché à côté de son nom, tient compte de la durée de chaque activité.
+Cliquez sur une activité pour ouvrir son panneau. Vous pouvez y noter son **responsable**, régler l'**avancement** et écrire des **notes**.
+
+Le responsable est un simple nom : PlanWil propose ceux déjà utilisés dans le planning, et le vôtre. Il apparaît dans l'infobulle de l'activité, dans la page [À faire](A-faire), qui peut n'afficher que les activités d'une personne, dans les exports Excel et CSV, et, si vous le cochez dans **Personnaliser**, dans le [reporting](Revue-et-reporting). Personne n'est prévenu : c'est une indication pour l'équipe. L'avancement du projet, affiché à côté de son nom, tient compte de la durée de chaque activité.
 
 Une activité commencée n'est plus déplacée par la résolution automatique des conflits.
 
