@@ -65,6 +65,8 @@ Cliquez sur une activité pour ouvrir son panneau. Vous pouvez y noter son **res
 
 Le responsable est un simple nom : PlanWil propose ceux déjà utilisés dans le planning, et le vôtre. Il apparaît dans l'infobulle de l'activité, dans la page [À faire](A-faire), qui peut n'afficher que les activités d'une personne, dans les exports Excel et CSV, et, si vous le cochez dans **Personnaliser**, dans le [reporting](Revue-et-reporting). Personne n'est prévenu : c'est une indication pour l'équipe. L'avancement du projet, affiché à côté de son nom, tient compte de la durée de chaque activité.
 
+![Le panneau d'une activité : responsable, et configuration imposée par le projet](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/responsable.png)
+
 Une activité commencée n'est plus déplacée par la résolution automatique des conflits.
 
 ## Liens entre activités

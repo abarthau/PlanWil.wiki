@@ -21,4 +21,6 @@ Cliquez sur un nom pour ouvrir l'activité dans son projet.
 
 En haut de la page, choisissez le nombre de semaines, un projet, un responsable (ou les activités sans responsable), ou seulement ce qui occupe le moyen. **Imprimer ou PDF** et **Excel** reprennent ce qui est affiché : pratique pour une réunion. La version imprimée a une case à cocher devant chaque activité.
 
+![La page À faire, filtrée sur un responsable](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/a-faire-responsable.png)
+
 Pour les seuls jalons, voir [Jalons](Jalons).

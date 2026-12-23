@@ -80,3 +80,5 @@ La version de PlanWil, le planning ouvert, la licence et les liens du projet. **
 **Effacer mes données de ce navigateur…** retire votre nom, vos préférences, vos favoris et vos plannings récents de ce PC. Les plannings restent dans leur dossier. Voir [Où sont vos données](Protection-des-donnees).
 
 Juste en dessous, un court paragraphe résume la sécurité de PlanWil et les tests faits avant chaque version, avec des liens vers [Sécurité](Securite), la [grille ANSSI](Grille-ANSSI) et les [tests avant publication](Tests-avant-publication).
+
+![Réglages, À propos : vos données, sécurité et tests](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/apropos-securite.png)

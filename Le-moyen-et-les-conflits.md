@@ -100,6 +100,8 @@ Pour une fermeture qui concerne plusieurs moyens, saisissez-la une fois puis cli
 
 Une salle peut être en configuration réunion, formation ou réception ; une machine, équipée d'un outillage ou d'un autre. Passer de l'une à l'autre est une tâche en soi, qui occupe le moyen. PlanWil la demande, la propose en modèle, et l'aide à la planification peut regrouper les activités pour changer moins souvent.
 
+![La bande des configurations, un conflit faute de tâche de changement, puis le regroupement des configurations](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/configurations.gif)
+
 ### Les déclarer
 
 Dans la vue du moyen, sous **Indisponibilités**, cliquez sur **Ajouter une configuration** et nommez-la. Le tableau **Temps de changement** donne, en jours ouvrés, la durée de la tâche de changement de la configuration de la ligne à celle de la colonne. Les deux sens peuvent différer. 0 : le changement se fait dans la journée, sans tâche.
@@ -112,7 +114,11 @@ Dans le panneau d'une activité qui occupe le moyen, choisissez sa **Configurati
 
 **Pour tout un projet** : bouton **Options** du projet, **Configuration du moyen**. Toutes ses activités qui occupent le moyen prennent cette configuration, ses sous-projets aussi, et les nouvelles activités la prennent d'elles-mêmes. Dans leur panneau, la configuration est alors grisée, avec la mention « imposée par le projet ». Choisir **Au choix, activité par activité** rend la main : chaque activité garde sa configuration, que vous pouvez de nouveau changer.
 
+![Le menu Options d'un projet, avec la configuration du moyen](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/configuration-projet.png)
+
 Une bande colorée sous la frise du moyen, dans sa vue comme dans celle d'un projet ou des conflits, montre dans quelle configuration il se trouve, jour après jour. Il reste dans une configuration jusqu'à la suivante ; les tâches de changement sont rayées. L'**Ordre de passage** indique aussi la configuration de chaque activité.
+
+![La bande des configurations sous la frise du moyen, dans la vue d'un projet](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/configurations-bande.png)
 
 ### Les tâches de changement
 
