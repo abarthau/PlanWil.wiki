@@ -78,3 +78,5 @@ Les premiers pas, la légende, les questions fréquentes et les raccourcis. Cett
 La version de PlanWil, le planning ouvert, la licence et les liens du projet. **Rechercher une mise à jour** compare votre version à celle publiée sur GitHub. **Vérifier à l'ouverture de PlanWil** le fait tout seul, une fois par jour au plus ; décochez pour l'éviter. Ce choix ne concerne que votre poste. Quand une version est disponible, vous pouvez lire ses nouveautés et l'installer. Voir [Installation](Installation).
 
 **Effacer mes données de ce navigateur…** retire votre nom, vos préférences, vos favoris et vos plannings récents de ce PC. Les plannings restent dans leur dossier. Voir [Où sont vos données](Protection-des-donnees).
+
+Juste en dessous, un court paragraphe résume la sécurité de PlanWil et les tests faits avant chaque version, avec des liens vers [Sécurité](Securite), la [grille ANSSI](Grille-ANSSI) et les [tests avant publication](Tests-avant-publication).
