@@ -2,7 +2,7 @@ Les vues et les projets sont dans la liste de gauche. Les autres commandes sont 
 
 ## Un projet
 
-Cliquez sur son nom dans la liste de gauche. La bande sombre en haut montre aussi les autres projets qui occupent le moyen.
+Cliquez sur son nom dans la liste de gauche. La bande sombre en haut montre aussi les autres projets qui occupent le moyen et, si le moyen a des configurations, celle où il se trouve.
 
 ## Plusieurs projets
 
@@ -28,7 +28,7 @@ Ctrl + F, ou la loupe à côté de **Projets**, cherche dans tous les projets : 
 
 ## Détails au survol
 
-Laissez la souris sur une barre : PlanWil affiche ses dates, son avancement, ce qui vient avant et après, ses conflits et le début des notes.
+Laissez la souris sur une barre : PlanWil affiche ses dates, son avancement, son responsable, la configuration du moyen demandée, ce qui vient avant et après, ses conflits et le début des notes.
 
 ## Régler l'affichage
 
@@ -67,6 +67,8 @@ Vos tailles sont mémorisées sur votre poste et ne changent rien pour vos coll�
 | Flèche en pointillés orange | Lien à régler, après le déplacement d'un [jalon](Jalons) |
 | Cadre vide en pointillés | Position actuelle d'une activité déplacée dans une simulation |
 | Rayures grises, sur la bande du moyen et derrière les activités | Moyen indisponible |
+| Bande de couleur sous la bande du moyen | [Configuration](Le-moyen-et-les-conflits#configurations) du moyen, jour après jour ; le nom s'affiche au survol |
+| Rayures sur cette bande | Tâche de changement de configuration |
 | Petit carré de couleur au coin d'une barre | Lien avec un projet qui n'est pas affiché |
 | Losange ou autre symbole, vide ou plein | [Jalon](Jalons) d'entrée, jalon de sortie |
 | Crochet | Projet ou macro-activité, plus clair à chaque niveau |

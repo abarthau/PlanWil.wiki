@@ -21,7 +21,7 @@ Cette page décrit comment PlanWil protège vos données, ce qu'il ne protège p
 | Un modèle PowerPoint piégé | Il est lu comme un simple document : ses macros ne sont ni exécutées ni reprises, et sa taille est limitée |
 | Une liste de dossiers partagés falsifiée | Elle est lue comme du texte et contrôlée, jamais exécutée. Aucun dossier ne s'ouvre sans que l'utilisateur l'ait désigné, et PlanWil vérifie qu'il contient un planning |
 | Des informations cachées dans une photo | La photo est redessinée : le lieu et l'appareil ne sont pas gardés |
-| Une saisie envoyée par le correcteur du navigateur | Le correcteur et les suggestions du navigateur sont désactivés. PlanWil utilise un dictionnaire intégré à la page, sans connexion |
+| Une saisie envoyée par le correcteur du navigateur | Le correcteur et les suggestions du navigateur sont désactivés, sur la page et sur chaque champ de saisie. PlanWil utilise un dictionnaire intégré à la page, sans connexion |
 | Une perte de données | Chaque poste n'écrit que son fichier ; une copie complète est faite toutes les 10 minutes si le planning a changé (réglable), chaque jour, avant chaque simulation appliquée et avant chaque copie depuis un autre planning |
 
 Ces protections sont vérifiées automatiquement avant chaque publication : voir [Tests avant publication](Tests-avant-publication).
@@ -57,6 +57,14 @@ Les deux empreintes doivent être identiques. La comparaison vaut pour le `PlanW
 
 PlanWil enregistre dans le dossier le nom saisi par chaque utilisateur, avec la date de ses 300 dernières modifications. Ces noms apparaissent dans le journal, dans la liste des personnes présentes, et sur les exports si vous gardez l'option **Nom de la personne**. Informez-en les utilisateurs si votre organisation le demande. Comment limiter ou effacer ces données : [Où sont vos données](Protection-des-donnees).
 
+## Contrôle fait pour la version 1.4.0
+
+Décembre 2026, d'après le guide de l'ANSSI sur la sécurité côté navigateur : voir la [grille ANSSI](Grille-ANSSI). Ce n'est pas un audit par un organisme indépendant.
+
+- **Ajouté** : Trusted Types, styles autorisés par leur empreinte, mode strict dans tous les fichiers.
+- **Corrigé** : avec les versions récentes de Chromium, la zone de commentaire pouvait réactiver le correcteur du navigateur ; il est maintenant coupé sur chaque champ.
+- **Ajouté** : un test par recommandation applicable, la comparaison de Preact et HTM avec la version officielle, l'analyse CodeQL et la note OpenSSF Scorecard.
+
 ## Contrôle fait pour la version 1.1.0
 
 Décembre 2026, par relecture du code et tests automatiques. Ce n'est pas un audit par un organisme indépendant.
@@ -67,13 +75,6 @@ Décembre 2026, par relecture du code et tests automatiques. Ce n'est pas un aud
 - **Corrigé** : les exports **Jalons** portaient toujours le nom de l'utilisateur. Ils suivent maintenant l'option **Nom de la personne**.
 - **Constaté** : le partage des données locales entre fichiers HTML d'un même navigateur. C'est une règle du navigateur ; elle est décrite plus haut, avec les moyens de s'en protéger.
 - **Outils de développement** : `npm audit` ne signale aucune faille connue.
-
-## Contrôle fait pour la version 1.4.0
-
-Décembre 2026, d'après le guide de l'ANSSI sur la sécurité côté navigateur : voir la [grille ANSSI](Grille-ANSSI). Ce n'est pas un audit par un organisme indépendant.
-
-- **Ajouté** : Trusted Types, styles autorisés par leur empreinte, mode strict dans tous les fichiers.
-- **Ajouté** : un test par recommandation applicable, la comparaison de Preact et HTM avec la version officielle, l'analyse CodeQL et la note OpenSSF Scorecard.
 
 ## Contrôle fait pour la version 1.0.0
 

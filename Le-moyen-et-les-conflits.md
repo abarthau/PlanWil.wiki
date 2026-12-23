@@ -18,7 +18,7 @@ Glisser la barre d'une macro-activité déplace toutes ses sous-activités. Des 
 
 - Deux projets **différents**, sous-projets compris, occupent le moyen le même jour ouvré.
 - Une activité occupe le moyen pendant une période où il est indisponible.
-- Le moyen doit changer de [configuration](#configurations) sans en avoir le temps.
+- Le moyen passe d'une [configuration](#configurations) à une autre sans tâche de changement entre les deux.
 
 Deux activités d'un même projet en parallèle ne comptent pas comme un conflit.
 

@@ -7,12 +7,12 @@ Avant chaque publication, GitHub reconstruit et teste PlanWil sur une machine ne
 | Étape | Ce qui est contrôlé |
 | --- | --- |
 | 1. Outils de développement | Aucune faille connue, grave ou critique, dans les outils qui servent à construire et à tester PlanWil |
-| 2. Calculs et partage | Dates, jours fériés, liens, conflits, chemin critique. Plusieurs postes modifient le même planning : rien n'est perdu, et tous arrivent au même résultat |
+| 2. Calculs et partage | Dates, jours fériés, liens, conflits, configurations, chemin critique. Plusieurs postes modifient le même planning : rien n'est perdu, et tous arrivent au même résultat. La copie de Preact et HTM est comparée à la version officielle |
 | 3. Fichier conforme au code | `PlanWil.html` est reconstruit, puis comparé au fichier proposé. S'ils diffèrent, tout s'arrête : rien ne peut être ajouté au fichier sans apparaître dans le code public |
 | 4. Interface | Un vrai navigateur (Chromium) ouvre PlanWil, clique, saisit, exporte et vérifie le résultat, écran par écran |
 | 5. Publication | `PlanWil.html` est publié avec son empreinte SHA-256, qui permet de vérifier le fichier reçu |
 
-Les mêmes contrôles ont lieu à chaque envoi de code, pas seulement pour une nouvelle version.
+Les mêmes contrôles ont lieu à chaque envoi de code, pas seulement pour une nouvelle version. Au total : plus d'un millier de vérifications, réparties en 7 fichiers de tests unitaires et 42 parcours dans le navigateur. Pendant ces parcours, le moindre refus de la politique de sécurité de la page fait échouer le test.
 
 Les recommandations de l'ANSSI pour la sécurité côté navigateur sont vérifiées une à une aux étapes 2 et 4 : voir la [grille ANSSI](Grille-ANSSI).
 

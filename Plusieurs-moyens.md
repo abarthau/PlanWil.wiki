@@ -52,7 +52,7 @@ Ces choix se trouvent aussi dans **Réglages**, onglet **Autres moyens**.
 | Modèles | Ajoutés ; un modèle du même nom est remplacé |
 | Activités enregistrées | Celles qui manquent sont ajoutées |
 
-Les projets, les activités, le nom et la photo du moyen ne sont jamais copiés.
+Les projets, les activités, le nom et la photo du moyen ne sont jamais copiés, ni ses [configurations](Le-moyen-et-les-conflits#configurations) et leurs temps de changement : ils sont propres à chaque moyen.
 
 ## Et l'affichage ?
 

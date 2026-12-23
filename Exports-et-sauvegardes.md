@@ -68,7 +68,7 @@ La case est cochée au départ. Un sous-projet reste avec son projet.
 Sans la case **Une page par projet**, le fichier `.xlsx` contient deux feuilles :
 
 - **Planning** : le planning dessiné avec des cellules de couleur, par jour, semaine ou mois. Les conflits sont en rouge, avec un « ! ». Les boutons **1**, **2** et **3** d'Excel, à gauche, replient les niveaux.
-- **Activités** : une ligne par activité, avec de vraies dates et de vrais nombres, à filtrer, trier ou calculer.
+- **Activités** : une ligne par activité, avec de vraies dates et de vrais nombres, à filtrer, trier ou calculer. La dernière colonne donne le responsable.
 
 Le logo, la date, le nom, la légende et le pied de page sont sur la feuille Planning. Les liens et le chemin critique n'y sont pas dessinés ; la colonne « Après » de la feuille Activités donne les liens.
 

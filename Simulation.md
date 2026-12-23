@@ -19,12 +19,13 @@ Une simulation n'est pas enregistrée : fermer PlanWil l'efface.
 
 1. Dans la vue du moyen, cliquez sur **Résoudre automatiquement**.
 2. Choisissez la règle : **garder l'ordre actuel**, ou **selon la priorité des projets**, que vous classez.
-3. Cliquez sur **Calculer une solution**.
+3. Si le moyen a des [configurations](Le-moyen-et-les-conflits#configurations), cochez au besoin **Regrouper les configurations** pour enchaîner les activités d'une même configuration.
+4. Cliquez sur **Calculer une solution**.
 
 ![Comparaison avec le planning actuel](https://raw.githubusercontent.com/wiki/abarthau/PlanWil/images/comparer.png)
 
 Le résultat s'ouvre dans une simulation : rien ne change pour vos collègues tant que vous n'appliquez pas.
 
-PlanWil respecte les liens et les indisponibilités du moyen. Il n'avance aucune activité et ne déplace pas celles qui sont commencées ou passées. Un conflit entre deux activités déjà commencées reste donc à régler à la main.
+PlanWil respecte les liens et les indisponibilités du moyen. Il ajoute les tâches de changement de configuration nécessaires, et recalcule celles qui ne sont pas commencées. Il n'avance aucune activité et ne déplace pas celles qui sont commencées ou passées. Un conflit entre deux activités déjà commencées reste donc à régler à la main.
 
 La solution proposée est correcte, mais pas forcément la meilleure. Essayez les deux règles et comparez.

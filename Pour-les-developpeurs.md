@@ -27,6 +27,12 @@ npm run test:e2e
 | `src/ortho.js`, `src/dico-fr.js` | Correcteur local et dictionnaire ; `node outils/dictionnaire.js <dossier>` fabrique le second à partir du paquet npm `dictionary-fr` |
 | `src/app.js` | Interface |
 | `src/style.css` | Mise en forme ; les couleurs viennent des apparences définies dans `app.js` |
+| `test/*.test.js` | Tests unitaires (`npm test`), dont `anssi.test.js` pour la [grille ANSSI](Grille-ANSSI) |
+| `test/*.js` | Parcours dans un vrai navigateur (`npm run test:e2e`) ; `jour.js` fixe la date et fait échouer tout refus de la politique de sécurité |
+
+Chaque fichier commence par un commentaire qui donne son rôle et son plan ; `app.js` est découpé en sections `/* ---------- … ---------- */`. Chaque fonction, composant ou constante de premier niveau est précédé d'une ligne qui dit à quoi il sert. Gardez cette règle pour ce que vous ajoutez, en français, et dites le pourquoi plutôt que le comment.
+
+Avant d'écrire du code, lisez les principes en tête de `app.js` : l'état de l'interface est dans `ui`, le planning ne se modifie que par `act()`, et un nouveau champ se déclare dans `engine.js` et dans `store.js`.
 
 ## Comment les données sont fusionnées
 
@@ -75,16 +81,16 @@ Une page ouverte en `file://` ne peut pas lire un fichier voisin, sauf une feuil
 
 | Début de la clé | Contenu |
 | --- | --- |
-| `r.` | Nom et photo du moyen |
+| `r.` | Moyen : nom, photo, logo, configurations (`r.confs`) et temps de changement (`r.chg`) |
 | `s.` | Réglages communs |
-| `p:` | Projet |
+| `p:` | Projet : nom, photo, couleur, rang, projet parent, configuration imposée (`conf`) |
 | `t:` | Activité |
 | `l:` | Lien entre deux activités |
 | `c:` | Indisponibilité du moyen |
 | `b:` | Activité enregistrée, proposée à la saisie |
 | `m:` | Modèle de projet, d'activité ou de macro-activité |
 
-Pour une activité, les champs sont : `p` (projet), `parent`, `name`, `start`, `dur`, `moyen`, `prov` (réservation à confirmer), `done`, `notes`, `ord` (rang), `mil`, `sym` et `prob` (type, symbole et probabilité d'un jalon). Les images sont des textes `data:image/…;base64`.
+Pour une activité, les champs sont : `p` (projet), `parent`, `name`, `start`, `dur`, `moyen`, `prov` (réservation à confirmer), `done`, `notes`, `ord` (rang), `mil`, `sym` et `prob` (type, symbole et probabilité d'un jalon), `pt` (point d'avancement de la revue), `ign` (indisponibilités ignorées), `conf` (configuration demandée), `cfrom` (configuration de départ d'une tâche de changement) et `who` (responsable). Les images sont des textes `data:image/…;base64`.
 
 Une suppression est enregistrée avec la valeur `null`. Les sauvegardes, elles, contiennent le planning complet dans un format directement lisible.
 

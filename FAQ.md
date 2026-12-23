@@ -82,6 +82,14 @@ Vérifiez son avancement : à 100 %, elle est considérée comme faite. Regardez
 
 Ils concernent des activités déjà commencées ou passées, que PlanWil ne déplace pas. Réglez-les à la main.
 
+### Un conflit apparaît alors qu'un seul projet occupe le moyen
+
+Le moyen passe sans doute d'une configuration à une autre sans tâche de changement entre les deux. Dans la liste des conflits, cliquez sur **Ajouter la tâche de changement**. Voir [Configurations](Le-moyen-et-les-conflits#configurations).
+
+### Je ne peux pas changer la configuration d'une activité
+
+Son projet impose une configuration : le choix est grisé, avec la mention « imposée par le projet ». Changez-la dans le menu **Options** du projet, ou choisissez **Au choix, activité par activité**.
+
 ### J'ai appliqué une simulation par erreur
 
 Faites Ctrl + Z. Si vous avez fermé PlanWil depuis, rechargez la copie « Avant une simulation » la plus récente : voir [Exports et sauvegardes](Exports-et-sauvegardes).
@@ -103,6 +111,10 @@ Non. Elles restent dans le dossier partagé, avec une copie de vos propres modif
 ### Où sont enregistrées les photos ?
 
 Dans les fichiers du planning, dans votre dossier partagé, en petite taille. Le fichier d'origine n'est pas copié, et le lieu de prise de vue n'est pas gardé.
+
+### PlanWil respecte-t-il les recommandations de l'ANSSI ?
+
+Celles du guide de l'ANSSI sur la sécurité dans le navigateur qui s'appliquent à PlanWil, oui : chacune est vérifiée par un test avant chaque version. Ce n'est pas une certification. Voir la [grille ANSSI](Grille-ANSSI).
 
 ### Comment effacer mes données de ce PC ?
 
